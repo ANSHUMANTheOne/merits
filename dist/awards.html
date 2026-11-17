@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en" data-page="awards">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#f2efe9" />
+    <meta
+      name="description"
+      content="Browse Anshuman’s school, science, volunteering and competition certificates."
+    />
+    <title>Awards cabinet — Anshuman</title>
+    <link
+      rel="preload"
+      href="fonts/space-grotesk-400-700.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="archive-data.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="topbar wrap">
+      <a href="index.html" class="signature">Anshuman<span>.</span></a>
+      <nav aria-label="Main navigation" class="nav">
+        <a href="index.html#work">Work</a><a href="about.html">About</a
+        ><a href="awards.html" aria-current="page"
+          >Awards <span aria-hidden="true">↗</span></a
+        >
+      </nav>
+      <a class="nav-tape" href="index.html#tapes"
+        >On tape <span aria-hidden="true">▸</span></a
+      >
+    </header>
+    <main id="main" class="wrap award-page">
+      <a href="index.html" class="overline back-link">← HOME</a>
+      <div class="award-heading">
+        <div>
+          <p class="overline">RECOGNITION / INDEX</p>
+          <h1>The awards<br />cabinet<span>.</span></h1>
+        </div>
+        <p>
+          School, science and technology, community, and competition
+          certificates. Pick a subject or browse the full collection.
+        </p>
+      </div>
+      <div class="award-cover" aria-label="Selected recognition records">
+        <a href="?category=FLL"
+          ><img
+            src="media/team-event-70.webp"
+            alt="The Pelagic Pioneers with their First LEGO League award"
+            loading="lazy"
+          /><span>First LEGO League ↗</span></a
+        >
+        <a href="?category=UN%20Earth%20Day%20Award"
+          ><img src="media/certificate-43.webp" alt="" loading="lazy" /><span
+            >UN Earth Day Award ↗</span
+          ></a
+        >
+        <a href="mediawaves.html"
+          ><img
+            src="media/felicitation.webp"
+            alt="The MediaWaves award presentation"
+            loading="lazy"
+          /><span>MediaWaves ↗</span></a
+        >
+      </div>
+      <div class="award-controls">
+        <div aria-label="Filter by subject" id="award-subjects"></div>
+        <div class="award-bar">
+          <label for="award-filter"
+            >Category
+            <select id="award-filter">
+              <option value="">All categories</option>
+            </select></label
+          ><label for="award-search"
+            >Search certificates
+            <input
+              type="search"
+              id="award-search"
+              placeholder="e.g. science, volunteering" /></label
+          ><label for="award-order"
+            >Sort
+            <select id="award-order">
+              <option value="archive">Archive order</option>
+              <option value="title">Title A–Z</option>
+            </select></label
+          >
+          <p class="overline" id="award-count" aria-live="polite"></p>
+        </div>
+      </div>
+      <div class="award-grid" id="award-grid"></div>
+      <button class="button dark" id="more" type="button">
+        Load more <span aria-hidden="true">↓</span>
+      </button>
+    </main>
+    <footer class="wrap footer">
+      <a class="signature" href="index.html">Anshuman<span>.</span></a
+      ><a class="overline" href="#top">BACK TO TOP ↑</a>
+    </footer>
+    <button
+      class="menu-toggle"
+      id="menu-toggle"
+      type="button"
+      aria-haspopup="dialog"
+      aria-controls="menu-panel"
+    >
+      <span aria-hidden="true">✳︎</span> MENU
+    </button>
+    <dialog
+      class="menu-panel dark-surface"
+      id="menu-panel"
+      aria-labelledby="menu-heading"
+    >
+      <div class="menu-top">
+        <p class="overline" id="menu-heading">ANSHUMAN / INDEX</p>
+        <button id="menu-close" aria-label="Close menu" type="button">×</button>
+      </div>
+      <nav class="menu-links" aria-label="Portfolio index">
+        <a href="index.html"
+          ><span class="overline">01</span>Home <i aria-hidden="true">↗</i></a
+        >
+        <a href="index.html#work"
+          ><span class="overline">02</span>Work <i aria-hidden="true">↗</i></a
+        >
+        <a href="index.html#tapes"
+          ><span class="overline">03</span>On tape
+          <i aria-hidden="true">↗</i></a
+        >
+        <a href="about.html"
+          ><span class="overline">04</span>About <i aria-hidden="true">↗</i></a
+        >
+        <a href="awards.html"
+          ><span class="overline">05</span>Recognition
+          <i aria-hidden="true">↗</i></a
+        >
+        <a href="index.html#contact"
+          ><span class="overline">06</span>Contact
+          <i aria-hidden="true">↗</i></a
+        >
+      </nav>
+    </dialog>
+    <dialog id="viewer" class="dark-surface" aria-labelledby="viewer-title">
+      <div class="viewer-bar">
+        <h2 id="viewer-title"></h2>
+        <button type="button" id="close-viewer" aria-label="Close viewer">
+          ×
+        </button>
+      </div>
+      <div id="viewer-content"></div>
+      <a id="original" target="_blank" rel="noopener">Open original ↗</a>
+    </dialog>
+    <span class="cursor-label" aria-hidden="true" id="cursor-label"></span>
+  </body>
+</html>

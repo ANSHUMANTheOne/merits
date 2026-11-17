@@ -1,0 +1,4047 @@
+{
+  "source": "https://66118637c3639.site123.me/",
+  "originalRecognitionImageUrls": 141,
+  "uniqueRecognitionRecords": 73,
+  "originalCategories": [
+    "ABACUS",
+    "ADNOC",
+    "ASSET",
+    "Adventure",
+    "CAMPK12",
+    "CERTIFICATES OF MERIT",
+    "CHESS",
+    "DPS - Primary",
+    "FLL",
+    "FRENCH",
+    "ISC Malayalam Samajam Awards",
+    "Interschool awards",
+    "KENKEN",
+    "MASTERCHEF",
+    "MISCALLANEOUS",
+    "SCHOLAR AWARD AND COMMENDATION",
+    "SCHOOL AWARDS",
+    "SCIENCE SYMPOSIUM",
+    "STELLA SCIENCE FAIR",
+    "TALENT AWARDS",
+    "UN Earth Day Award",
+    "Volunteering"
+  ],
+  "notes": "Dimensions refer to the highest-resolution source provided by SITE123 or the known YouTube thumbnail. Null means the original could not be measured. Alternate source images remain in this inventory and are represented once in the public-facing index.",
+  "assets": [
+    {
+      "id": "recognition-source-1",
+      "originalUrl": "https://files.cdn-files-a.com/uploads/9114910/2000_6818d10aec444.jpg",
+      "localPath": "dist/media/certificate-1.webp",
+      "type": "image",
+      "title": "SCHOLAR AWARD AND COMMENDATION",
+      "description": null,
+      "category": [
+        "SCHOLAR AWARD AND COMMENDATION"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        1836,
+        2493
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 0.73646,
+      "localDimensions": [
+        280,
+        380
+      ]
+    },
+    {
+      "id": "recognition-source-2",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_63931334bec22_filter_6611872971be4.jpg",
+      "localPath": "dist/media/certificate-2.webp",
+      "type": "image",
+      "title": "SCHOLAR AWARD AND COMMENDATION",
+      "description": null,
+      "category": [
+        "SCHOLAR AWARD AND COMMENDATION"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        2000,
+        1545
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.2945,
+      "localDimensions": [
+        380,
+        294
+      ]
+    },
+    {
+      "id": "recognition-source-3",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_63f10254dcb84.jpg",
+      "localPath": "dist/media/certificate-3.webp",
+      "type": "image",
+      "title": "Scholar recognition",
+      "description": null,
+      "category": [
+        "SCHOLAR AWARD AND COMMENDATION"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        871,
+        633
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.37599,
+      "localDimensions": [
+        380,
+        276
+      ]
+    },
+    {
+      "id": "recognition-source-4",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_63f10f146a771.jpg",
+      "localPath": "dist/media/certificate-4.webp",
+      "type": "image",
+      "title": "Gold Commendation Certificate",
+      "description": null,
+      "category": [
+        "SCHOLAR AWARD AND COMMENDATION"
+      ],
+      "year": "2022â€“23",
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        2000,
+        1413
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.41543,
+      "localDimensions": [
+        380,
+        268
+      ]
+    },
+    {
+      "id": "recognition-source-5",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_63f10f149f62c_filter_63f10f818d1d5.jpg",
+      "localPath": "dist/media/certificate-5.webp",
+      "type": "image",
+      "title": "CERTIFICATES OF MERIT",
+      "description": null,
+      "category": [
+        "CERTIFICATES OF MERIT"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        2000,
+        2902
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 0.68918,
+      "localDimensions": [
+        262,
+        380
+      ]
+    },
+    {
+      "id": "recognition-source-6",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_63f10f15aac8d_filter_63f10f5ee4e74.jpg",
+      "localPath": "dist/media/certificate-6.webp",
+      "type": "image",
+      "title": "CERTIFICATES OF MERIT",
+      "description": null,
+      "category": [
+        "CERTIFICATES OF MERIT"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        2000,
+        2841
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 0.70398,
+      "localDimensions": [
+        268,
+        380
+      ]
+    },
+    {
+      "id": "recognition-source-7",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_63f10f146a671.jpg",
+      "localPath": "dist/media/certificate-7.webp",
+      "type": "image",
+      "title": "CERTIFICATES OF MERIT",
+      "description": null,
+      "category": [
+        "CERTIFICATES OF MERIT"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        2000,
+        1399
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.42959,
+      "localDimensions": [
+        380,
+        266
+      ]
+    },
+    {
+      "id": "recognition-source-8",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_6213926c5b492_filter_63919fe45c152.jpg",
+      "localPath": "dist/media/certificate-8.webp",
+      "type": "image",
+      "title": "KENKEN",
+      "description": null,
+      "category": [
+        "KENKEN"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        1646,
+        1275
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.29098,
+      "localDimensions": [
+        380,
+        294
+      ]
+    },
+    {
+      "id": "recognition-source-9",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_62139616e4d9b.jpg",
+      "localPath": "dist/media/certificate-9.webp",
+      "type": "image",
+      "title": "KENKEN",
+      "description": null,
+      "category": [
+        "KENKEN"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        1280,
+        959
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.33472,
+      "localDimensions": [
+        380,
+        285
+      ]
+    },
+    {
+      "id": "recognition-source-10",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_62139616e49ac.jpg",
+      "localPath": "dist/media/certificate-10.webp",
+      "type": "image",
+      "title": "KENKEN",
+      "description": null,
+      "category": [
+        "KENKEN"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        1280,
+        1080
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.18519,
+      "localDimensions": [
+        380,
+        321
+      ]
+    },
+    {
+      "id": "recognition-source-11",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_6393132f234d5.jpg",
+      "localPath": "dist/media/certificate-11.webp",
+      "type": "image",
+      "title": "KENKEN",
+      "description": null,
+      "category": [
+        "KENKEN"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        1654,
+        2339
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 0.70714,
+      "localDimensions": [
+        269,
+        380
+      ]
+    },
+    {
+      "id": "recognition-source-12",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_639313343c0d3.jpg",
+      "localPath": "dist/media/certificate-12.webp",
+      "type": "image",
+      "title": "Science Symposium Â· First place",
+      "description": null,
+      "category": [
+        "SCIENCE SYMPOSIUM"
+      ],
+      "year": "2021",
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        2000,
+        1545
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.2945,
+      "localDimensions": [
+        380,
+        294
+      ]
+    },
+    {
+      "id": "recognition-source-13",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_63f10f1468066_filter_63f10f6ec0e01.jpg",
+      "localPath": "dist/media/certificate-13.webp",
+      "type": "image",
+      "title": "SCIENCE SYMPOSIUM",
+      "description": null,
+      "category": [
+        "SCIENCE SYMPOSIUM"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        2000,
+        2885
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 0.69324,
+      "localDimensions": [
+        263,
+        380
+      ]
+    },
+    {
+      "id": "recognition-source-14",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_63931332c42b9.jpg",
+      "localPath": "dist/media/certificate-14.webp",
+      "type": "image",
+      "title": "ADNOC",
+      "description": null,
+      "category": [
+        "ADNOC"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        2000,
+        1414
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.41443,
+      "localDimensions": [
+        380,
+        269
+      ]
+    },
+    {
+      "id": "recognition-source-15",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_6213962396e40.jpg",
+      "localPath": "dist/media/certificate-15.webp",
+      "type": "image",
+      "title": "ADNOC",
+      "description": null,
+      "category": [
+        "ADNOC"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        1082,
+        751
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.44075,
+      "localDimensions": [
+        380,
+        264
+      ]
+    },
+    {
+      "id": "recognition-source-16",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_6213980027e55.jpg",
+      "localPath": "dist/media/certificate-16.webp",
+      "type": "image",
+      "title": "ADNOC",
+      "description": null,
+      "category": [
+        "ADNOC"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        1115,
+        400
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 2.7875,
+      "localDimensions": [
+        380,
+        136
+      ]
+    },
+    {
+      "id": "recognition-source-17",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_63931335cf1bc.jpg",
+      "localPath": "dist/media/certificate-17.webp",
+      "type": "image",
+      "title": "ADNOC",
+      "description": null,
+      "category": [
+        "ADNOC"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        2000,
+        1415
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.41343,
+      "localDimensions": [
+        380,
+        269
+      ]
+    },
+    {
+      "id": "recognition-source-18",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_6213926c8932e_filter_63f102dac6dd3.jpg",
+      "localPath": "dist/media/certificate-18.webp",
+      "type": "image",
+      "title": "FRENCH",
+      "description": null,
+      "category": [
+        "FRENCH"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        1500,
+        1125
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.33333,
+      "localDimensions": [
+        380,
+        285
+      ]
+    },
+    {
+      "id": "recognition-source-19",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_63931332c4f2d.jpg",
+      "localPath": "dist/media/certificate-19.webp",
+      "type": "image",
+      "title": "ASSET Â· Outstanding Performance in Science",
+      "description": null,
+      "category": [
+        "ASSET"
+      ],
+      "year": "2020â€“21",
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        2000,
+        1413
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.41543,
+      "localDimensions": [
+        380,
+        268
+      ]
+    },
+    {
+      "id": "recognition-source-20",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_641593d81d351.jpg",
+      "localPath": "dist/media/certificate-20.webp",
+      "type": "image",
+      "title": "ASSET Â· Outstanding Performance",
+      "description": null,
+      "category": [
+        "ASSET"
+      ],
+      "year": "2022â€“23",
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        2000,
+        1545
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.2945,
+      "localDimensions": [
+        380,
+        294
+      ]
+    },
+    {
+      "id": "recognition-source-21",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_641593e8d5b79.jpg",
+      "localPath": "dist/media/certificate-21.webp",
+      "type": "image",
+      "title": "ASSET Â· Outstanding Performance",
+      "description": null,
+      "category": [
+        "ASSET"
+      ],
+      "year": "2021â€“22",
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        2000,
+        1413
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.41543,
+      "localDimensions": [
+        380,
+        268
+      ]
+    },
+    {
+      "id": "recognition-source-22",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_63931332c295d.jpg",
+      "localPath": "dist/media/certificate-22.webp",
+      "type": "image",
+      "title": "ASSET Â· Outstanding Performance",
+      "description": null,
+      "category": [
+        "ASSET"
+      ],
+      "year": "2020â€“21",
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        2000,
+        1413
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.41543,
+      "localDimensions": [
+        380,
+        268
+      ]
+    },
+    {
+      "id": "recognition-source-23",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_63931332c39ed.jpg",
+      "localPath": "dist/media/certificate-23.webp",
+      "type": "image",
+      "title": "ASSET Â· Outstanding Performance in Mathematics",
+      "description": null,
+      "category": [
+        "ASSET"
+      ],
+      "year": "2020â€“21",
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        2000,
+        1413
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.41543,
+      "localDimensions": [
+        380,
+        268
+      ]
+    },
+    {
+      "id": "recognition-source-24",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_6213926c96518.jpg",
+      "localPath": "dist/media/certificate-24.webp",
+      "type": "image",
+      "title": "Stella Science Fair Â· Award certificate",
+      "description": null,
+      "category": [
+        "STELLA SCIENCE FAIR"
+      ],
+      "year": "2021",
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        1755,
+        1241
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.41418,
+      "localDimensions": [
+        380,
+        269
+      ]
+    },
+    {
+      "id": "recognition-source-25",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_6393133454ab3.jpg",
+      "localPath": "dist/media/certificate-25.webp",
+      "type": "image",
+      "title": "Stella Science Fair Â· Award certificate",
+      "description": null,
+      "category": [
+        "STELLA SCIENCE FAIR"
+      ],
+      "year": "2021",
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        2000,
+        1414
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.41443,
+      "localDimensions": [
+        380,
+        269
+      ]
+    },
+    {
+      "id": "recognition-source-26",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_63931333c619b.jpg",
+      "localPath": "dist/media/certificate-26.webp",
+      "type": "image",
+      "title": "STELLA SCIENCE FAIR",
+      "description": null,
+      "category": [
+        "STELLA SCIENCE FAIR"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        2000,
+        1414
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.41443,
+      "localDimensions": [
+        380,
+        269
+      ]
+    },
+    {
+      "id": "recognition-source-27",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_621398c404a98_filter_63f10005ba3d9.jpg",
+      "localPath": "dist/media/certificate-27.webp",
+      "type": "image",
+      "title": "STELLA SCIENCE FAIR",
+      "description": null,
+      "category": [
+        "STELLA SCIENCE FAIR"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        1559,
+        626
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 2.49042,
+      "localDimensions": [
+        380,
+        153
+      ]
+    },
+    {
+      "id": "recognition-source-28",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_6213962d374cb_filter_63919fce573a4.jpg",
+      "localPath": "dist/media/certificate-28.webp",
+      "type": "image",
+      "title": "STELLA SCIENCE FAIR",
+      "description": null,
+      "category": [
+        "STELLA SCIENCE FAIR"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        962,
+        683
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.40849,
+      "localDimensions": [
+        380,
+        270
+      ]
+    },
+    {
+      "id": "recognition-source-29",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_63931333bacf0.jpg",
+      "localPath": "dist/media/certificate-29.webp",
+      "type": "image",
+      "title": "STEM Olympics Â· First position",
+      "description": null,
+      "category": [
+        "CAMPK12"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        2000,
+        1546
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.29366,
+      "localDimensions": [
+        380,
+        294
+      ]
+    },
+    {
+      "id": "recognition-source-30",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_6393133484ca4.jpg",
+      "localPath": "dist/media/certificate-30.webp",
+      "type": "image",
+      "title": "CAMPK12",
+      "description": null,
+      "category": [
+        "CAMPK12"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        2000,
+        1545
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.2945,
+      "localDimensions": [
+        380,
+        294
+      ]
+    },
+    {
+      "id": "recognition-source-31",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_6391a4455ff53_filter_63f10075c7df2.jpg",
+      "localPath": "dist/media/certificate-31.webp",
+      "type": "image",
+      "title": "CAMPK12",
+      "description": null,
+      "category": [
+        "CAMPK12"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        1003,
+        720
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.39306,
+      "localDimensions": [
+        380,
+        273
+      ]
+    },
+    {
+      "id": "recognition-source-32",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_63931334b404c.jpg",
+      "localPath": "dist/media/certificate-32.webp",
+      "type": "image",
+      "title": "ABACUS",
+      "description": null,
+      "category": [
+        "ABACUS"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        2000,
+        1545
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.2945,
+      "localDimensions": [
+        380,
+        294
+      ]
+    },
+    {
+      "id": "recognition-source-33",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_621395f14f289_filter_6391a43757ee8.jpg",
+      "localPath": "dist/media/certificate-33.webp",
+      "type": "image",
+      "title": "ABACUS",
+      "description": null,
+      "category": [
+        "ABACUS"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        2000,
+        1417
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.41143,
+      "localDimensions": [
+        380,
+        269
+      ]
+    },
+    {
+      "id": "recognition-source-34",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_6213926c93ed7.jpg",
+      "localPath": "dist/media/certificate-34.webp",
+      "type": "image",
+      "title": "CHESS",
+      "description": null,
+      "category": [
+        "CHESS"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        1625,
+        1125
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.44444,
+      "localDimensions": [
+        380,
+        263
+      ]
+    },
+    {
+      "id": "recognition-source-35",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_621395e6aaad8.jpg",
+      "localPath": "dist/media/certificate-35.webp",
+      "type": "image",
+      "title": "CHESS",
+      "description": null,
+      "category": [
+        "CHESS"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        2000,
+        1521
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.31492,
+      "localDimensions": [
+        380,
+        289
+      ]
+    },
+    {
+      "id": "recognition-source-36",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_6213926c8edf1.jpg",
+      "localPath": "dist/media/certificate-36.webp",
+      "type": "image",
+      "title": "SCHOOL AWARDS",
+      "description": null,
+      "category": [
+        "SCHOOL AWARDS"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        2000,
+        1125
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.77778,
+      "localDimensions": [
+        380,
+        214
+      ]
+    },
+    {
+      "id": "recognition-source-37",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_6213926c87d3b_filter_63f1005050e3b.jpg",
+      "localPath": "dist/media/certificate-37.webp",
+      "type": "image",
+      "title": "SCHOOL AWARDS",
+      "description": null,
+      "category": [
+        "SCHOOL AWARDS"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        1500,
+        1125
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.33333,
+      "localDimensions": [
+        380,
+        285
+      ]
+    },
+    {
+      "id": "recognition-source-38",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_63931334e31fd.jpg",
+      "localPath": "dist/media/certificate-38.webp",
+      "type": "image",
+      "title": "SCHOOL AWARDS",
+      "description": null,
+      "category": [
+        "SCHOOL AWARDS"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        2000,
+        1545
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.2945,
+      "localDimensions": [
+        380,
+        294
+      ]
+    },
+    {
+      "id": "recognition-source-39",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_639313329310f.jpg",
+      "localPath": "dist/media/certificate-39.webp",
+      "type": "image",
+      "title": "DPS - Primary",
+      "description": null,
+      "category": [
+        "DPS - Primary"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        2000,
+        1545
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.2945,
+      "localDimensions": [
+        380,
+        294
+      ]
+    },
+    {
+      "id": "recognition-source-40",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_639313332cfe9_filter_63f10a075511e.jpg",
+      "localPath": "dist/media/certificate-40.webp",
+      "type": "image",
+      "title": "DPS - Primary",
+      "description": null,
+      "category": [
+        "DPS - Primary"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        2000,
+        1545
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.2945,
+      "localDimensions": [
+        380,
+        294
+      ]
+    },
+    {
+      "id": "recognition-source-41",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_6393133234306.jpg",
+      "localPath": "dist/media/certificate-41.webp",
+      "type": "image",
+      "title": "DPS - Primary",
+      "description": null,
+      "category": [
+        "DPS - Primary"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        2000,
+        1545
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.2945,
+      "localDimensions": [
+        380,
+        294
+      ]
+    },
+    {
+      "id": "recognition-source-42",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_63931335aeb03.jpg",
+      "localPath": "dist/media/certificate-42.webp",
+      "type": "image",
+      "title": "MASTERCHEF",
+      "description": null,
+      "category": [
+        "MASTERCHEF"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        2000,
+        1545
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.2945,
+      "localDimensions": [
+        380,
+        294
+      ]
+    },
+    {
+      "id": "recognition-source-43",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_6393133558c1f.jpg",
+      "localPath": "dist/media/certificate-43.webp",
+      "type": "image",
+      "title": "UN International Earth Day Quiz Â· Winner",
+      "description": null,
+      "category": [
+        "UN Earth Day Award"
+      ],
+      "year": "2021",
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        2000,
+        1545
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.2945,
+      "localDimensions": [
+        380,
+        294
+      ]
+    },
+    {
+      "id": "recognition-source-44",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_63f10f14937b8.jpg",
+      "localPath": "dist/media/certificate-44.webp",
+      "type": "image",
+      "title": "ISC Malayalam Samajam Awards",
+      "description": null,
+      "category": [
+        "ISC Malayalam Samajam Awards"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        2000,
+        2679
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 0.74655,
+      "localDimensions": [
+        284,
+        380
+      ]
+    },
+    {
+      "id": "recognition-source-45",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_63f10f149a3d2.jpg",
+      "localPath": "dist/media/certificate-45.webp",
+      "type": "image",
+      "title": "ISC Malayalam Samajam Awards",
+      "description": null,
+      "category": [
+        "ISC Malayalam Samajam Awards"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        2000,
+        1372
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.45773,
+      "localDimensions": [
+        380,
+        261
+      ]
+    },
+    {
+      "id": "recognition-source-46",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_63f10f149a162.jpg",
+      "localPath": "dist/media/certificate-46.webp",
+      "type": "image",
+      "title": "ISC Malayalam Samajam Awards",
+      "description": null,
+      "category": [
+        "ISC Malayalam Samajam Awards"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        2000,
+        1440
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.38889,
+      "localDimensions": [
+        380,
+        274
+      ]
+    },
+    {
+      "id": "recognition-source-47",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_63f10f149c453.jpg",
+      "localPath": "dist/media/certificate-47.webp",
+      "type": "image",
+      "title": "ISC Malayalam Samajam Awards",
+      "description": null,
+      "category": [
+        "ISC Malayalam Samajam Awards"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        2000,
+        1402
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.42653,
+      "localDimensions": [
+        380,
+        266
+      ]
+    },
+    {
+      "id": "recognition-source-48",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_63f10f149bfc3.jpg",
+      "localPath": "dist/media/certificate-48.webp",
+      "type": "image",
+      "title": "ISC Malayalam Samajam Awards",
+      "description": null,
+      "category": [
+        "ISC Malayalam Samajam Awards"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        2000,
+        2687
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 0.74432,
+      "localDimensions": [
+        283,
+        380
+      ]
+    },
+    {
+      "id": "recognition-source-49",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_63f10f149c329.jpg",
+      "localPath": "dist/media/certificate-49.webp",
+      "type": "image",
+      "title": "ISC Malayalam Samajam Awards",
+      "description": null,
+      "category": [
+        "ISC Malayalam Samajam Awards"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        2000,
+        2687
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 0.74432,
+      "localDimensions": [
+        283,
+        380
+      ]
+    },
+    {
+      "id": "recognition-source-50",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_621395d3171cb_filter_63f10aaeec1f9.jpg",
+      "localPath": "dist/media/certificate-50.webp",
+      "type": "image",
+      "title": "MISCALLANEOUS",
+      "description": null,
+      "category": [
+        "MISCALLANEOUS"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        2000,
+        1444
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.38504,
+      "localDimensions": [
+        380,
+        274
+      ]
+    },
+    {
+      "id": "recognition-source-51",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_639313354d6a9.jpg",
+      "localPath": "dist/media/certificate-51.webp",
+      "type": "image",
+      "title": "MISCALLANEOUS",
+      "description": null,
+      "category": [
+        "MISCALLANEOUS"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        2000,
+        1545
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.2945,
+      "localDimensions": [
+        380,
+        294
+      ]
+    },
+    {
+      "id": "recognition-source-52",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_639313348503c.jpg",
+      "localPath": "dist/media/certificate-52.webp",
+      "type": "image",
+      "title": "MISCALLANEOUS",
+      "description": null,
+      "category": [
+        "MISCALLANEOUS"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        2000,
+        1545
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.2945,
+      "localDimensions": [
+        380,
+        294
+      ]
+    },
+    {
+      "id": "recognition-source-53",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_63931332c2a77.jpg",
+      "localPath": "dist/media/certificate-53.webp",
+      "type": "image",
+      "title": "MISCALLANEOUS",
+      "description": null,
+      "category": [
+        "MISCALLANEOUS"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        2000,
+        1435
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.39373,
+      "localDimensions": [
+        380,
+        273
+      ]
+    },
+    {
+      "id": "recognition-source-54",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_62138fc17ca8d.jpg",
+      "localPath": "dist/media/certificate-54.webp",
+      "type": "image",
+      "title": "MISCALLANEOUS",
+      "description": null,
+      "category": [
+        "MISCALLANEOUS"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        938,
+        725
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.29379,
+      "localDimensions": [
+        380,
+        294
+      ]
+    },
+    {
+      "id": "recognition-source-55",
+      "originalUrl": "https://files.cdn-files-a.com/uploads/9114910/2000_6818cef021a1f.jpg",
+      "localPath": "dist/media/certificate-55.webp",
+      "type": "image",
+      "title": "Interschool event photograph",
+      "description": null,
+      "category": [
+        "Interschool awards"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        1280,
+        852
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.50235,
+      "localDimensions": [
+        380,
+        253
+      ]
+    },
+    {
+      "id": "recognition-source-56",
+      "originalUrl": "https://files.cdn-files-a.com/uploads/9114910/2000_6818d350b3d5b.jpg",
+      "localPath": "dist/media/certificate-56.webp",
+      "type": "image",
+      "title": "Interschool Certificate of Merit",
+      "description": null,
+      "category": [
+        "Interschool awards"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        2000,
+        1413
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.41543,
+      "localDimensions": [
+        380,
+        268
+      ]
+    },
+    {
+      "id": "recognition-source-57",
+      "originalUrl": "https://files.cdn-files-a.com/uploads/9114910/2000_6818d3525db77.jpg",
+      "localPath": "dist/media/certificate-57.webp",
+      "type": "image",
+      "title": "Interschool awards",
+      "description": null,
+      "category": [
+        "Interschool awards"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        2000,
+        1462
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.36799,
+      "localDimensions": [
+        380,
+        278
+      ]
+    },
+    {
+      "id": "recognition-source-58",
+      "originalUrl": "https://files.cdn-files-a.com/uploads/9114910/2000_6818d35449535.jpg",
+      "localPath": "dist/media/certificate-58.webp",
+      "type": "image",
+      "title": "Session & Proactivity Competition Â· Third place",
+      "description": null,
+      "category": [
+        "Interschool awards"
+      ],
+      "year": "2024â€“25",
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        2000,
+        1459
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.3708,
+      "localDimensions": [
+        380,
+        277
+      ]
+    },
+    {
+      "id": "recognition-source-59",
+      "originalUrl": "https://files.cdn-files-a.com/uploads/9114910/2000_6818ccb8b90ef.png",
+      "localPath": "dist/media/certificate-59.webp",
+      "type": "image",
+      "title": "Volunteering",
+      "description": null,
+      "category": [
+        "Volunteering"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        536,
+        720
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 0.74444,
+      "localDimensions": [
+        283,
+        380
+      ]
+    },
+    {
+      "id": "recognition-source-60",
+      "originalUrl": "https://files.cdn-files-a.com/uploads/9114910/2000_6818ccb78a57d.png",
+      "localPath": "dist/media/certificate-60.webp",
+      "type": "image",
+      "title": "Volunteering",
+      "description": null,
+      "category": [
+        "Volunteering"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        912,
+        642
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.42056,
+      "localDimensions": [
+        380,
+        268
+      ]
+    },
+    {
+      "id": "recognition-source-61",
+      "originalUrl": "https://files.cdn-files-a.com/uploads/9114910/2000_6818ccb7bb14a.png",
+      "localPath": "dist/media/certificate-61.webp",
+      "type": "image",
+      "title": "Volunteering",
+      "description": null,
+      "category": [
+        "Volunteering"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        994,
+        705
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.40993,
+      "localDimensions": [
+        380,
+        270
+      ]
+    },
+    {
+      "id": "recognition-source-62",
+      "originalUrl": "https://files.cdn-files-a.com/uploads/9114910/2000_68e150a0df001.png",
+      "localPath": "dist/media/certificate-62.webp",
+      "type": "image",
+      "title": "World River Run Â· Recognition",
+      "description": null,
+      "category": [
+        "Volunteering"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        1184,
+        864
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.37037,
+      "localDimensions": [
+        380,
+        277
+      ]
+    },
+    {
+      "id": "recognition-source-63",
+      "originalUrl": "https://files.cdn-files-a.com/uploads/9114910/2000_6818ccb887966.png",
+      "localPath": "dist/media/certificate-63.webp",
+      "type": "image",
+      "title": "Volunteering",
+      "description": null,
+      "category": [
+        "Volunteering"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        906,
+        615
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.47317,
+      "localDimensions": [
+        380,
+        258
+      ]
+    },
+    {
+      "id": "recognition-source-64",
+      "originalUrl": "https://files.cdn-files-a.com/uploads/9114910/2000_6818ccb703538.jpg",
+      "localPath": "dist/media/certificate-64.webp",
+      "type": "image",
+      "title": "Volunteering",
+      "description": null,
+      "category": [
+        "Volunteering"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        914,
+        654
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.39755,
+      "localDimensions": [
+        380,
+        272
+      ]
+    },
+    {
+      "id": "recognition-source-65",
+      "originalUrl": "https://files.cdn-files-a.com/uploads/9114910/2000_6818ccb68c13b.jpg",
+      "localPath": "dist/media/certificate-65.webp",
+      "type": "image",
+      "title": "Volunteering",
+      "description": null,
+      "category": [
+        "Volunteering"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        906,
+        618
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.46602,
+      "localDimensions": [
+        380,
+        259
+      ]
+    },
+    {
+      "id": "recognition-source-66",
+      "originalUrl": "https://files.cdn-files-a.com/uploads/9114910/2000_68e15090ea351.png",
+      "localPath": "dist/media/certificate-66.webp",
+      "type": "image",
+      "title": "World River Run Â· Recognition",
+      "description": null,
+      "category": [
+        "Volunteering"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        547,
+        777
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 0.70399,
+      "localDimensions": [
+        268,
+        380
+      ]
+    },
+    {
+      "id": "recognition-source-67",
+      "originalUrl": "https://files.cdn-files-a.com/uploads/9114910/2000_68e15091c3368.png",
+      "localPath": "dist/media/certificate-67.webp",
+      "type": "image",
+      "title": "Clean UAE Campaign Â· Participation",
+      "description": null,
+      "category": [
+        "Volunteering"
+      ],
+      "year": "2024",
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        935,
+        658
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.42097,
+      "localDimensions": [
+        380,
+        267
+      ]
+    },
+    {
+      "id": "recognition-source-68",
+      "originalUrl": "https://files.cdn-files-a.com/uploads/9114910/2000_68e20c6ca3eaa.png",
+      "localPath": "dist/media/certificate-68.webp",
+      "type": "image",
+      "title": "Aster Volunteers Â· Appreciation",
+      "description": null,
+      "category": [
+        "Volunteering"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        574,
+        810
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 0.70864,
+      "localDimensions": [
+        269,
+        380
+      ]
+    },
+    {
+      "id": "recognition-source-69",
+      "originalUrl": "https://files.cdn-files-a.com/uploads/9114910/2000_6818cd1844030.png",
+      "localPath": "dist/media/certificate-69.webp",
+      "type": "image",
+      "title": "Adventure",
+      "description": null,
+      "category": [
+        "Adventure"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        981,
+        692
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.41763,
+      "localDimensions": [
+        380,
+        268
+      ]
+    },
+    {
+      "id": "recognition-source-70",
+      "originalUrl": "https://files.cdn-files-a.com/uploads/9114910/2000_6818cd9520ff9.png",
+      "localPath": "dist/media/certificate-70.webp",
+      "type": "image",
+      "title": "First LEGO League Â· Nationals photograph",
+      "description": null,
+      "category": [
+        "FLL"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        1392,
+        883
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.57644,
+      "localDimensions": [
+        380,
+        241
+      ]
+    },
+    {
+      "id": "recognition-source-71",
+      "originalUrl": "https://files.cdn-files-a.com/uploads/9114910/2000_6818cd9521556.png",
+      "localPath": "dist/media/certificate-71.webp",
+      "type": "image",
+      "title": "First LEGO League Â· Team photograph",
+      "description": null,
+      "category": [
+        "FLL"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        1381,
+        885
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.56045,
+      "localDimensions": [
+        380,
+        244
+      ]
+    },
+    {
+      "id": "recognition-source-72",
+      "originalUrl": "https://files.cdn-files-a.com/uploads/9114910/2000_68d4f4d93db40.png",
+      "localPath": "dist/media/certificate-72.webp",
+      "type": "image",
+      "title": "MediaWaves Young Talent Award Â· Coverage",
+      "description": null,
+      "category": [
+        "TALENT AWARDS"
+      ],
+      "year": "2025",
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        1366,
+        730
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.87123,
+      "localDimensions": [
+        380,
+        203
+      ]
+    },
+    {
+      "id": "recognition-source-73",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_661189675bd04.png",
+      "localPath": "dist/media/certificate-73.webp",
+      "type": "image",
+      "title": "STEM Olympics Â· First position",
+      "description": null,
+      "category": [
+        "CAMPK12"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 29",
+      "originalDimensions": [
+        2000,
+        1546
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.29366,
+      "localDimensions": [
+        380,
+        294
+      ]
+    },
+    {
+      "id": "recognition-source-74",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_661189676b3c1.png",
+      "localPath": "dist/media/certificate-74.webp",
+      "type": "image",
+      "title": "CAMPK12",
+      "description": null,
+      "category": [
+        "CAMPK12"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 30",
+      "originalDimensions": [
+        2000,
+        1545
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.2945,
+      "localDimensions": [
+        380,
+        294
+      ]
+    },
+    {
+      "id": "recognition-source-75",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_66118966b68f2.png",
+      "localPath": "dist/media/certificate-75.webp",
+      "type": "image",
+      "title": "CAMPK12",
+      "description": null,
+      "category": [
+        "CAMPK12"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 31",
+      "originalDimensions": [
+        1003,
+        720
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.39306,
+      "localDimensions": [
+        380,
+        273
+      ]
+    },
+    {
+      "id": "recognition-source-76",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_6611896710345.png",
+      "localPath": "dist/media/certificate-76.webp",
+      "type": "image",
+      "title": "ABACUS",
+      "description": null,
+      "category": [
+        "ABACUS"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 32",
+      "originalDimensions": [
+        2000,
+        1545
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.2945,
+      "localDimensions": [
+        380,
+        294
+      ]
+    },
+    {
+      "id": "recognition-source-77",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_66118966e10b6.png",
+      "localPath": "dist/media/certificate-77.webp",
+      "type": "image",
+      "title": "ABACUS",
+      "description": null,
+      "category": [
+        "ABACUS"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 33",
+      "originalDimensions": [
+        2000,
+        1417
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.41143,
+      "localDimensions": [
+        380,
+        269
+      ]
+    },
+    {
+      "id": "recognition-source-78",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_66118957114f0.png",
+      "localPath": "dist/media/certificate-78.webp",
+      "type": "image",
+      "title": "MISCALLANEOUS",
+      "description": null,
+      "category": [
+        "MISCALLANEOUS"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 54",
+      "originalDimensions": [
+        938,
+        725
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.29379,
+      "localDimensions": [
+        380,
+        294
+      ]
+    },
+    {
+      "id": "recognition-source-79",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_66118958bff4e.png",
+      "localPath": "dist/media/certificate-79.webp",
+      "type": "image",
+      "title": "MISCALLANEOUS",
+      "description": null,
+      "category": [
+        "MISCALLANEOUS"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 52",
+      "originalDimensions": [
+        2000,
+        1545
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.2945,
+      "localDimensions": [
+        380,
+        294
+      ]
+    },
+    {
+      "id": "recognition-source-80",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_66118958c0372.png",
+      "localPath": "dist/media/certificate-80.webp",
+      "type": "image",
+      "title": "MISCALLANEOUS",
+      "description": null,
+      "category": [
+        "MISCALLANEOUS"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 51",
+      "originalDimensions": [
+        2000,
+        1545
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.2945,
+      "localDimensions": [
+        380,
+        294
+      ]
+    },
+    {
+      "id": "recognition-source-81",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_66118959065a9.png",
+      "localPath": "dist/media/certificate-81.webp",
+      "type": "image",
+      "title": "MISCALLANEOUS",
+      "description": null,
+      "category": [
+        "MISCALLANEOUS"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 50",
+      "originalDimensions": [
+        2000,
+        1444
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.38504,
+      "localDimensions": [
+        380,
+        274
+      ]
+    },
+    {
+      "id": "recognition-source-82",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_6611895b6dbb4.png",
+      "localPath": "dist/media/certificate-82.webp",
+      "type": "image",
+      "title": "ISC Malayalam Samajam Awards",
+      "description": null,
+      "category": [
+        "ISC Malayalam Samajam Awards"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 49",
+      "originalDimensions": [
+        2000,
+        2687
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 0.74432,
+      "localDimensions": [
+        283,
+        380
+      ]
+    },
+    {
+      "id": "recognition-source-83",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_6611895b33327.png",
+      "localPath": "dist/media/certificate-83.webp",
+      "type": "image",
+      "title": "ISC Malayalam Samajam Awards",
+      "description": null,
+      "category": [
+        "ISC Malayalam Samajam Awards"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 48",
+      "originalDimensions": [
+        2000,
+        2687
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 0.74432,
+      "localDimensions": [
+        283,
+        380
+      ]
+    },
+    {
+      "id": "recognition-source-84",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_6611895b6db7c.png",
+      "localPath": "dist/media/certificate-84.webp",
+      "type": "image",
+      "title": "ISC Malayalam Samajam Awards",
+      "description": null,
+      "category": [
+        "ISC Malayalam Samajam Awards"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 47",
+      "originalDimensions": [
+        2000,
+        1402
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.42653,
+      "localDimensions": [
+        380,
+        266
+      ]
+    },
+    {
+      "id": "recognition-source-85",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_6611895b6e517.png",
+      "localPath": "dist/media/certificate-85.webp",
+      "type": "image",
+      "title": "ISC Malayalam Samajam Awards",
+      "description": null,
+      "category": [
+        "ISC Malayalam Samajam Awards"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 46",
+      "originalDimensions": [
+        2000,
+        1440
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.38889,
+      "localDimensions": [
+        380,
+        274
+      ]
+    },
+    {
+      "id": "recognition-source-86",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_6611895b6ea74.png",
+      "localPath": "dist/media/certificate-86.webp",
+      "type": "image",
+      "title": "ISC Malayalam Samajam Awards",
+      "description": null,
+      "category": [
+        "ISC Malayalam Samajam Awards"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 45",
+      "originalDimensions": [
+        2000,
+        1372
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.45773,
+      "localDimensions": [
+        380,
+        261
+      ]
+    },
+    {
+      "id": "recognition-source-87",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_6611895de5896.png",
+      "localPath": "dist/media/certificate-87.webp",
+      "type": "image",
+      "title": "ISC Malayalam Samajam Awards",
+      "description": null,
+      "category": [
+        "ISC Malayalam Samajam Awards"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 44",
+      "originalDimensions": [
+        2000,
+        2679
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 0.74655,
+      "localDimensions": [
+        284,
+        380
+      ]
+    },
+    {
+      "id": "recognition-source-88",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_6611895e0b262.png",
+      "localPath": "dist/media/certificate-88.webp",
+      "type": "image",
+      "title": "UN International Earth Day Quiz Â· Winner",
+      "description": null,
+      "category": [
+        "UN Earth Day Award"
+      ],
+      "year": "2021",
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 43",
+      "originalDimensions": [
+        2000,
+        1545
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.2945,
+      "localDimensions": [
+        380,
+        294
+      ]
+    },
+    {
+      "id": "recognition-source-89",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_661189600f46a.png",
+      "localPath": "dist/media/certificate-89.webp",
+      "type": "image",
+      "title": "MASTERCHEF",
+      "description": null,
+      "category": [
+        "MASTERCHEF"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 42",
+      "originalDimensions": [
+        2000,
+        1545
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.2945,
+      "localDimensions": [
+        380,
+        294
+      ]
+    },
+    {
+      "id": "recognition-source-90",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_6611896213a62.png",
+      "localPath": "dist/media/certificate-90.webp",
+      "type": "image",
+      "title": "DPS - Primary",
+      "description": null,
+      "category": [
+        "DPS - Primary"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 41",
+      "originalDimensions": [
+        2000,
+        1545
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.2945,
+      "localDimensions": [
+        380,
+        294
+      ]
+    },
+    {
+      "id": "recognition-source-91",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_6611896235676.png",
+      "localPath": "dist/media/certificate-91.webp",
+      "type": "image",
+      "title": "DPS - Primary",
+      "description": null,
+      "category": [
+        "DPS - Primary"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 40",
+      "originalDimensions": [
+        2000,
+        1545
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.2945,
+      "localDimensions": [
+        380,
+        294
+      ]
+    },
+    {
+      "id": "recognition-source-92",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_6611896301b9d.png",
+      "localPath": "dist/media/certificate-92.webp",
+      "type": "image",
+      "title": "DPS - Primary",
+      "description": null,
+      "category": [
+        "DPS - Primary"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 39",
+      "originalDimensions": [
+        2000,
+        1545
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.2945,
+      "localDimensions": [
+        380,
+        294
+      ]
+    },
+    {
+      "id": "recognition-source-93",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_661189633f696.png",
+      "localPath": "dist/media/certificate-93.webp",
+      "type": "image",
+      "title": "SCHOOL AWARDS",
+      "description": null,
+      "category": [
+        "SCHOOL AWARDS"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 38",
+      "originalDimensions": [
+        2000,
+        1545
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.2945,
+      "localDimensions": [
+        380,
+        294
+      ]
+    },
+    {
+      "id": "recognition-source-94",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_66118963c3ea0.png",
+      "localPath": "dist/media/certificate-94.webp",
+      "type": "image",
+      "title": "SCHOOL AWARDS",
+      "description": null,
+      "category": [
+        "SCHOOL AWARDS"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 37",
+      "originalDimensions": [
+        1500,
+        1125
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.33333,
+      "localDimensions": [
+        380,
+        285
+      ]
+    },
+    {
+      "id": "recognition-source-95",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_6611896468105.png",
+      "localPath": "dist/media/certificate-95.webp",
+      "type": "image",
+      "title": "SCHOOL AWARDS",
+      "description": null,
+      "category": [
+        "SCHOOL AWARDS"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 36",
+      "originalDimensions": [
+        2000,
+        1125
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.77778,
+      "localDimensions": [
+        380,
+        214
+      ]
+    },
+    {
+      "id": "recognition-source-96",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_66118964ec46f.png",
+      "localPath": "dist/media/certificate-96.webp",
+      "type": "image",
+      "title": "CHESS",
+      "description": null,
+      "category": [
+        "CHESS"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 35",
+      "originalDimensions": [
+        2000,
+        1521
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.31492,
+      "localDimensions": [
+        380,
+        289
+      ]
+    },
+    {
+      "id": "recognition-source-97",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_6611896567fc7.png",
+      "localPath": "dist/media/certificate-97.webp",
+      "type": "image",
+      "title": "CHESS",
+      "description": null,
+      "category": [
+        "CHESS"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 34",
+      "originalDimensions": [
+        1625,
+        1125
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.44444,
+      "localDimensions": [
+        380,
+        263
+      ]
+    },
+    {
+      "id": "recognition-source-98",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_66118967b8cc2.png",
+      "localPath": "dist/media/certificate-98.webp",
+      "type": "image",
+      "title": "STELLA SCIENCE FAIR",
+      "description": null,
+      "category": [
+        "STELLA SCIENCE FAIR"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 28",
+      "originalDimensions": [
+        962,
+        683
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.40849,
+      "localDimensions": [
+        380,
+        270
+      ]
+    },
+    {
+      "id": "recognition-source-99",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_66118968cd07b.png",
+      "localPath": "dist/media/certificate-99.webp",
+      "type": "image",
+      "title": "STELLA SCIENCE FAIR",
+      "description": null,
+      "category": [
+        "STELLA SCIENCE FAIR"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 27",
+      "originalDimensions": [
+        1559,
+        626
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 2.49042,
+      "localDimensions": [
+        380,
+        153
+      ]
+    },
+    {
+      "id": "recognition-source-100",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_6611896aa38ce.png",
+      "localPath": "dist/media/certificate-100.webp",
+      "type": "image",
+      "title": "STELLA SCIENCE FAIR",
+      "description": null,
+      "category": [
+        "STELLA SCIENCE FAIR"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 26",
+      "originalDimensions": [
+        2000,
+        1414
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.41443,
+      "localDimensions": [
+        380,
+        269
+      ]
+    },
+    {
+      "id": "recognition-source-101",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_6611896b218f1.png",
+      "localPath": "dist/media/certificate-101.webp",
+      "type": "image",
+      "title": "Stella Science Fair Â· Award certificate",
+      "description": null,
+      "category": [
+        "STELLA SCIENCE FAIR"
+      ],
+      "year": "2021",
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 25",
+      "originalDimensions": [
+        2000,
+        1414
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.41443,
+      "localDimensions": [
+        380,
+        269
+      ]
+    },
+    {
+      "id": "recognition-source-102",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_6611896c6c6ec.png",
+      "localPath": "dist/media/certificate-102.webp",
+      "type": "image",
+      "title": "Stella Science Fair Â· Award certificate",
+      "description": null,
+      "category": [
+        "STELLA SCIENCE FAIR"
+      ],
+      "year": "2021",
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 24",
+      "originalDimensions": [
+        1755,
+        1241
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.41418,
+      "localDimensions": [
+        380,
+        269
+      ]
+    },
+    {
+      "id": "recognition-source-103",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_6611896ca4df6.png",
+      "localPath": "dist/media/certificate-103.webp",
+      "type": "image",
+      "title": "ASSET Â· Distinguished Performance",
+      "description": null,
+      "category": [
+        "ASSET"
+      ],
+      "year": "2023â€“24",
+      "project": "recognition",
+      "usage": "Archive preview and original viewer",
+      "originalDimensions": [
+        1119,
+        793
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.4111,
+      "localDimensions": [
+        380,
+        269
+      ]
+    },
+    {
+      "id": "recognition-source-104",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_6611896cde2ba.png",
+      "localPath": "dist/media/certificate-104.webp",
+      "type": "image",
+      "title": "ASSET Â· Outstanding Performance in Mathematics",
+      "description": null,
+      "category": [
+        "ASSET"
+      ],
+      "year": "2020â€“21",
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 23",
+      "originalDimensions": [
+        2000,
+        1413
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.41543,
+      "localDimensions": [
+        380,
+        268
+      ]
+    },
+    {
+      "id": "recognition-source-105",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_6611896d222a4.png",
+      "localPath": "dist/media/certificate-105.webp",
+      "type": "image",
+      "title": "ASSET Â· Outstanding Performance",
+      "description": null,
+      "category": [
+        "ASSET"
+      ],
+      "year": "2020â€“21",
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 22",
+      "originalDimensions": [
+        2000,
+        1413
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.41543,
+      "localDimensions": [
+        380,
+        268
+      ]
+    },
+    {
+      "id": "recognition-source-106",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_6611896d2291a.png",
+      "localPath": "dist/media/certificate-106.webp",
+      "type": "image",
+      "title": "ASSET Â· Outstanding Performance",
+      "description": null,
+      "category": [
+        "ASSET"
+      ],
+      "year": "2021â€“22",
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 21",
+      "originalDimensions": [
+        2000,
+        1413
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.41543,
+      "localDimensions": [
+        380,
+        268
+      ]
+    },
+    {
+      "id": "recognition-source-107",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_6611896d93123.png",
+      "localPath": "dist/media/certificate-107.webp",
+      "type": "image",
+      "title": "ASSET Â· Outstanding Performance",
+      "description": null,
+      "category": [
+        "ASSET"
+      ],
+      "year": "2022â€“23",
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 20",
+      "originalDimensions": [
+        2000,
+        1545
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.2945,
+      "localDimensions": [
+        380,
+        294
+      ]
+    },
+    {
+      "id": "recognition-source-108",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_6611896dcf756.png",
+      "localPath": "dist/media/certificate-108.webp",
+      "type": "image",
+      "title": "ASSET Â· Outstanding Performance in Science",
+      "description": null,
+      "category": [
+        "ASSET"
+      ],
+      "year": "2020â€“21",
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 19",
+      "originalDimensions": [
+        2000,
+        1413
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.41543,
+      "localDimensions": [
+        380,
+        268
+      ]
+    },
+    {
+      "id": "recognition-source-109",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_6611897094c74.png",
+      "localPath": "dist/media/certificate-109.webp",
+      "type": "image",
+      "title": "FRENCH",
+      "description": null,
+      "category": [
+        "FRENCH"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 18",
+      "originalDimensions": [
+        1500,
+        1125
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.33333,
+      "localDimensions": [
+        380,
+        285
+      ]
+    },
+    {
+      "id": "recognition-source-110",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_66118971210c2.png",
+      "localPath": "dist/media/certificate-110.webp",
+      "type": "image",
+      "title": "ADNOC",
+      "description": null,
+      "category": [
+        "ADNOC"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 17",
+      "originalDimensions": [
+        2000,
+        1415
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.41343,
+      "localDimensions": [
+        380,
+        269
+      ]
+    },
+    {
+      "id": "recognition-source-111",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_66118971316d4.png",
+      "localPath": "dist/media/certificate-111.webp",
+      "type": "image",
+      "title": "ADNOC",
+      "description": null,
+      "category": [
+        "ADNOC"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 16",
+      "originalDimensions": [
+        1115,
+        400
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 2.7875,
+      "localDimensions": [
+        380,
+        136
+      ]
+    },
+    {
+      "id": "recognition-source-112",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_6611897206ac9.png",
+      "localPath": "dist/media/certificate-112.webp",
+      "type": "image",
+      "title": "ADNOC",
+      "description": null,
+      "category": [
+        "ADNOC"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 15",
+      "originalDimensions": [
+        1082,
+        751
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.44075,
+      "localDimensions": [
+        380,
+        264
+      ]
+    },
+    {
+      "id": "recognition-source-113",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_661189723f256.png",
+      "localPath": "dist/media/certificate-113.webp",
+      "type": "image",
+      "title": "ADNOC",
+      "description": null,
+      "category": [
+        "ADNOC"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 14",
+      "originalDimensions": [
+        2000,
+        1414
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.41443,
+      "localDimensions": [
+        380,
+        269
+      ]
+    },
+    {
+      "id": "recognition-source-114",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_66118972629b0.png",
+      "localPath": "dist/media/certificate-114.webp",
+      "type": "image",
+      "title": "SCIENCE SYMPOSIUM",
+      "description": null,
+      "category": [
+        "SCIENCE SYMPOSIUM"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 13",
+      "originalDimensions": [
+        2000,
+        2885
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 0.69324,
+      "localDimensions": [
+        263,
+        380
+      ]
+    },
+    {
+      "id": "recognition-source-115",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_66118972de823.png",
+      "localPath": "dist/media/certificate-115.webp",
+      "type": "image",
+      "title": "Science Symposium Â· First place",
+      "description": null,
+      "category": [
+        "SCIENCE SYMPOSIUM"
+      ],
+      "year": "2021",
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 12",
+      "originalDimensions": [
+        2000,
+        1545
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.2945,
+      "localDimensions": [
+        380,
+        294
+      ]
+    },
+    {
+      "id": "recognition-source-116",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_66118973b38bf.png",
+      "localPath": "dist/media/certificate-116.webp",
+      "type": "image",
+      "title": "KENKEN",
+      "description": null,
+      "category": [
+        "KENKEN"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 8",
+      "originalDimensions": [
+        1646,
+        1275
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.29098,
+      "localDimensions": [
+        380,
+        294
+      ]
+    },
+    {
+      "id": "recognition-source-117",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_661189756a4b7.png",
+      "localPath": "dist/media/certificate-117.webp",
+      "type": "image",
+      "title": "KENKEN",
+      "description": null,
+      "category": [
+        "KENKEN"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 10",
+      "originalDimensions": [
+        1280,
+        1080
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.18519,
+      "localDimensions": [
+        380,
+        321
+      ]
+    },
+    {
+      "id": "recognition-source-118",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_66118976153a0.png",
+      "localPath": "dist/media/certificate-118.webp",
+      "type": "image",
+      "title": "KENKEN",
+      "description": null,
+      "category": [
+        "KENKEN"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 9",
+      "originalDimensions": [
+        1280,
+        959
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.33472,
+      "localDimensions": [
+        380,
+        285
+      ]
+    },
+    {
+      "id": "recognition-source-119",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_661189766a1ec.png",
+      "localPath": "dist/media/certificate-119.webp",
+      "type": "image",
+      "title": "KENKEN",
+      "description": null,
+      "category": [
+        "KENKEN"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 8",
+      "originalDimensions": [
+        1646,
+        1275
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.29098,
+      "localDimensions": [
+        380,
+        294
+      ]
+    },
+    {
+      "id": "recognition-source-120",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_6611897692a0b.png",
+      "localPath": "dist/media/certificate-120.webp",
+      "type": "image",
+      "title": "CERTIFICATES OF MERIT",
+      "description": null,
+      "category": [
+        "CERTIFICATES OF MERIT"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 7",
+      "originalDimensions": [
+        2000,
+        1399
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.42959,
+      "localDimensions": [
+        380,
+        266
+      ]
+    },
+    {
+      "id": "recognition-source-121",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_66118976d9ad4.png",
+      "localPath": "dist/media/certificate-121.webp",
+      "type": "image",
+      "title": "Scholar recognition",
+      "description": null,
+      "category": [
+        "SCHOLAR AWARD AND COMMENDATION"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 3",
+      "originalDimensions": [
+        871,
+        633
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.37599,
+      "localDimensions": [
+        380,
+        276
+      ]
+    },
+    {
+      "id": "recognition-source-122",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_6611897a62bb8.png",
+      "localPath": "dist/media/certificate-122.webp",
+      "type": "image",
+      "title": "SCHOLAR AWARD AND COMMENDATION",
+      "description": null,
+      "category": [
+        "SCHOLAR AWARD AND COMMENDATION"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 2",
+      "originalDimensions": [
+        2000,
+        1545
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.2945,
+      "localDimensions": [
+        380,
+        294
+      ]
+    },
+    {
+      "id": "recognition-source-123",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_66118b2277c9a.png",
+      "localPath": "dist/media/certificate-123.webp",
+      "type": "image",
+      "title": "MISCALLANEOUS",
+      "description": null,
+      "category": [
+        "MISCALLANEOUS"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 54",
+      "originalDimensions": [
+        938,
+        725
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.29379,
+      "localDimensions": [
+        380,
+        294
+      ]
+    },
+    {
+      "id": "recognition-source-124",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_66118b22e50dd.png",
+      "localPath": "dist/media/certificate-124.webp",
+      "type": "image",
+      "title": "MISCALLANEOUS",
+      "description": null,
+      "category": [
+        "MISCALLANEOUS"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 53",
+      "originalDimensions": [
+        2000,
+        1435
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.39373,
+      "localDimensions": [
+        380,
+        273
+      ]
+    },
+    {
+      "id": "recognition-source-125",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_66118b2328d56.png",
+      "localPath": "dist/media/certificate-125.webp",
+      "type": "image",
+      "title": "MISCALLANEOUS",
+      "description": null,
+      "category": [
+        "MISCALLANEOUS"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 52",
+      "originalDimensions": [
+        2000,
+        1545
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.2945,
+      "localDimensions": [
+        380,
+        294
+      ]
+    },
+    {
+      "id": "recognition-source-126",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_66118b2328c47.png",
+      "localPath": "dist/media/certificate-126.webp",
+      "type": "image",
+      "title": "MISCALLANEOUS",
+      "description": null,
+      "category": [
+        "MISCALLANEOUS"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 51",
+      "originalDimensions": [
+        2000,
+        1545
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.2945,
+      "localDimensions": [
+        380,
+        294
+      ]
+    },
+    {
+      "id": "recognition-source-127",
+      "originalUrl": "https://images.cdn-files-a.com/uploads/9114910/2000_66118b2329f6d.png",
+      "localPath": "dist/media/certificate-127.webp",
+      "type": "image",
+      "title": "MISCALLANEOUS",
+      "description": null,
+      "category": [
+        "MISCALLANEOUS"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 50",
+      "originalDimensions": [
+        2000,
+        1444
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.38504,
+      "localDimensions": [
+        380,
+        274
+      ]
+    },
+    {
+      "id": "recognition-source-128",
+      "originalUrl": "https://files.cdn-files-a.com/uploads/9114910/2000_6818d11d0dcbb.jpg",
+      "localPath": "dist/media/certificate-128.webp",
+      "type": "image",
+      "title": "SCHOLAR AWARD AND COMMENDATION",
+      "description": null,
+      "category": [
+        "SCHOLAR AWARD AND COMMENDATION"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 1",
+      "originalDimensions": [
+        1836,
+        2493
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 0.73646,
+      "localDimensions": [
+        280,
+        380
+      ]
+    },
+    {
+      "id": "recognition-source-129",
+      "originalUrl": "https://files.cdn-files-a.com/uploads/9114910/2000_6818d11d43ff2.jpg",
+      "localPath": "dist/media/certificate-129.webp",
+      "type": "image",
+      "title": "Interschool Certificate of Merit",
+      "description": null,
+      "category": [
+        "Interschool awards"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 56",
+      "originalDimensions": [
+        1655,
+        2343
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 0.70636,
+      "localDimensions": [
+        268,
+        380
+      ]
+    },
+    {
+      "id": "recognition-source-130",
+      "originalUrl": "https://files.cdn-files-a.com/uploads/9114910/2000_6818d11d442eb.jpg",
+      "localPath": "dist/media/certificate-130.webp",
+      "type": "image",
+      "title": "Interschool awards",
+      "description": null,
+      "category": [
+        "Interschool awards"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 57",
+      "originalDimensions": [
+        1679,
+        2297
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 0.73095,
+      "localDimensions": [
+        278,
+        380
+      ]
+    },
+    {
+      "id": "recognition-source-131",
+      "originalUrl": "https://files.cdn-files-a.com/uploads/9114910/2000_6818d11d48d44.jpg",
+      "localPath": "dist/media/certificate-131.webp",
+      "type": "image",
+      "title": "Session & Proactivity Competition Â· Third place",
+      "description": null,
+      "category": [
+        "Interschool awards"
+      ],
+      "year": "2024â€“25",
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 58",
+      "originalDimensions": [
+        1727,
+        2368
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 0.72931,
+      "localDimensions": [
+        277,
+        380
+      ]
+    },
+    {
+      "id": "recognition-source-132",
+      "originalUrl": "https://files.cdn-files-a.com/uploads/9114910/2000_6818d12e11675.png",
+      "localPath": "dist/media/certificate-132.webp",
+      "type": "image",
+      "title": "Volunteering",
+      "description": null,
+      "category": [
+        "Volunteering"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 60",
+      "originalDimensions": [
+        912,
+        642
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.42056,
+      "localDimensions": [
+        380,
+        268
+      ]
+    },
+    {
+      "id": "recognition-source-133",
+      "originalUrl": "https://files.cdn-files-a.com/uploads/9114910/2000_6818d12e11648.png",
+      "localPath": "dist/media/certificate-133.webp",
+      "type": "image",
+      "title": "Volunteering",
+      "description": null,
+      "category": [
+        "Volunteering"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 61",
+      "originalDimensions": [
+        994,
+        705
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.40993,
+      "localDimensions": [
+        380,
+        270
+      ]
+    },
+    {
+      "id": "recognition-source-134",
+      "originalUrl": "https://files.cdn-files-a.com/uploads/9114910/2000_6818d12e121ff.png",
+      "localPath": "dist/media/certificate-134.webp",
+      "type": "image",
+      "title": "Volunteering",
+      "description": null,
+      "category": [
+        "Volunteering"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 63",
+      "originalDimensions": [
+        906,
+        615
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.47317,
+      "localDimensions": [
+        380,
+        258
+      ]
+    },
+    {
+      "id": "recognition-source-135",
+      "originalUrl": "https://files.cdn-files-a.com/uploads/9114910/2000_6818d12e140c8.png",
+      "localPath": "dist/media/certificate-135.webp",
+      "type": "image",
+      "title": "Adventure",
+      "description": null,
+      "category": [
+        "Adventure"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 69",
+      "originalDimensions": [
+        981,
+        692
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.41763,
+      "localDimensions": [
+        380,
+        268
+      ]
+    },
+    {
+      "id": "recognition-source-136",
+      "originalUrl": "https://files.cdn-files-a.com/uploads/9114910/2000_6818d12e57968.png",
+      "localPath": "dist/media/certificate-136.webp",
+      "type": "image",
+      "title": "First LEGO League Â· Team photograph",
+      "description": null,
+      "category": [
+        "FLL"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 71",
+      "originalDimensions": [
+        1381,
+        885
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.56045,
+      "localDimensions": [
+        380,
+        244
+      ]
+    },
+    {
+      "id": "recognition-source-137",
+      "originalUrl": "https://files.cdn-files-a.com/uploads/9114910/2000_6818d12e54f48.png",
+      "localPath": "dist/media/certificate-137.webp",
+      "type": "image",
+      "title": "First LEGO League Â· Nationals photograph",
+      "description": null,
+      "category": [
+        "FLL"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 70",
+      "originalDimensions": [
+        1392,
+        883
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.57644,
+      "localDimensions": [
+        380,
+        241
+      ]
+    },
+    {
+      "id": "recognition-source-138",
+      "originalUrl": "https://files.cdn-files-a.com/uploads/9114910/2000_6818d12e568dd.jpg",
+      "localPath": "dist/media/certificate-138.webp",
+      "type": "image",
+      "title": "Volunteering",
+      "description": null,
+      "category": [
+        "Volunteering"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 64",
+      "originalDimensions": [
+        914,
+        654
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.39755,
+      "localDimensions": [
+        380,
+        272
+      ]
+    },
+    {
+      "id": "recognition-source-139",
+      "originalUrl": "https://files.cdn-files-a.com/uploads/9114910/2000_6818d12e596ac.png",
+      "localPath": "dist/media/certificate-139.webp",
+      "type": "image",
+      "title": "Volunteering",
+      "description": null,
+      "category": [
+        "Volunteering"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 59",
+      "originalDimensions": [
+        536,
+        720
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 0.74444,
+      "localDimensions": [
+        283,
+        380
+      ]
+    },
+    {
+      "id": "recognition-source-140",
+      "originalUrl": "https://files.cdn-files-a.com/uploads/9114910/2000_6818d12e53400.jpg",
+      "localPath": "dist/media/certificate-140.webp",
+      "type": "image",
+      "title": "Volunteering",
+      "description": null,
+      "category": [
+        "Volunteering"
+      ],
+      "year": null,
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 65",
+      "originalDimensions": [
+        906,
+        618
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.46602,
+      "localDimensions": [
+        380,
+        259
+      ]
+    },
+    {
+      "id": "recognition-source-141",
+      "originalUrl": "https://files.cdn-files-a.com/uploads/9114910/2000_68d4f50fec559.png",
+      "localPath": "dist/media/certificate-141.webp",
+      "type": "image",
+      "title": "MediaWaves Young Talent Award Â· Coverage",
+      "description": null,
+      "category": [
+        "TALENT AWARDS"
+      ],
+      "year": "2025",
+      "project": "recognition",
+      "usage": "Alternate original of recognition record 72",
+      "originalDimensions": [
+        1366,
+        730
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.87123,
+      "localDimensions": [
+        380,
+        203
+      ]
+    },
+    {
+      "id": "team-0",
+      "originalUrl": "https://files.cdn-files-a.com/uploads/9114910/800_68c31121387c0.jpg",
+      "localPath": "dist/media/team-0.webp",
+      "type": "image",
+      "title": "EcoGen Environmental School Club",
+      "description": "Member",
+      "category": "Community",
+      "year": null,
+      "project": "about",
+      "usage": "Team index",
+      "originalDimensions": [
+        320,
+        320
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.0,
+      "localDimensions": [
+        320,
+        320
+      ]
+    },
+    {
+      "id": "team-1",
+      "originalUrl": "https://files.cdn-files-a.com/uploads/9114910/800_68c3115f49406.jpg",
+      "localPath": "dist/media/team-1.webp",
+      "type": "image",
+      "title": "Volunteer Hub AE",
+      "description": "Student ambassador",
+      "category": "Community",
+      "year": null,
+      "project": "about",
+      "usage": "Team index",
+      "originalDimensions": [
+        320,
+        320
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.0,
+      "localDimensions": [
+        320,
+        320
+      ]
+    },
+    {
+      "id": "team-2",
+      "originalUrl": "https://files.cdn-files-a.com/uploads/9114910/800_68d4f3eb1186f.jpg",
+      "localPath": "dist/media/team-2.webp",
+      "type": "image",
+      "title": "Tawazoun",
+      "description": "Student ambassador and Green Champion",
+      "category": "Community",
+      "year": null,
+      "project": "about",
+      "usage": "Team index",
+      "originalDimensions": [
+        130,
+        131
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 0.99237,
+      "localDimensions": [
+        130,
+        131
+      ]
+    },
+    {
+      "id": "team-3",
+      "originalUrl": "https://files.cdn-files-a.com/uploads/9114910/800_68c3139c70b6e.png",
+      "localPath": "dist/media/team-3.webp",
+      "type": "image",
+      "title": "MUN School Team",
+      "description": "Team member",
+      "category": "Community",
+      "year": null,
+      "project": "about",
+      "usage": "Team index",
+      "originalDimensions": [
+        800,
+        800
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.0,
+      "localDimensions": [
+        420,
+        420
+      ]
+    },
+    {
+      "id": "team-4",
+      "originalUrl": "https://files.cdn-files-a.com/uploads/9114910/800_68c3122c1aacd.jpg",
+      "localPath": "dist/media/team-4.webp",
+      "type": "image",
+      "title": "First LEGO League International",
+      "description": "Project manager, Pelagic Pioneers. Regional and national champions, selected to represent the UAE in Massachusetts.",
+      "category": "Community",
+      "year": null,
+      "project": "about",
+      "usage": "Team index",
+      "originalDimensions": [
+        701,
+        679
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.0324,
+      "localDimensions": [
+        420,
+        407
+      ]
+    },
+    {
+      "id": "felicitation",
+      "originalUrl": "https://cdn-media.f-static.net/uploads/9114910/normal_68d2dd8d2ec82.mp4",
+      "localPath": null,
+      "type": "video",
+      "title": "MediaWaves Young Talent Award",
+      "description": null,
+      "category": "Recognition",
+      "year": "2025",
+      "project": "mediawaves",
+      "usage": "Original MP4 playback via On tape and relevant case study",
+      "originalDimensions": [
+        832,
+        464
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.7931,
+      "durationSeconds": 31.45
+    },
+    {
+      "id": "felicitation-poster",
+      "originalUrl": "https://files.cdn-files-a.com/uploads/9114910/800_68d2ddcf22de7.jpg",
+      "localPath": "dist/media/felicitation.webp",
+      "type": "image",
+      "title": "MediaWaves Young Talent Award poster",
+      "description": null,
+      "category": "Recognition",
+      "year": "2025",
+      "project": "mediawaves",
+      "usage": "Poster, thumbnails and editorial collages",
+      "originalDimensions": [
+        800,
+        533
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.50094,
+      "localDimensions": [
+        800,
+        533
+      ]
+    },
+    {
+      "id": "intro",
+      "originalUrl": "https://cdn-media.f-static.net/uploads/9114910/normal_68919aa44066f.mp4",
+      "localPath": null,
+      "type": "video",
+      "title": "A word from Anshuman",
+      "description": null,
+      "category": "Personal",
+      "year": null,
+      "project": "about",
+      "usage": "Original MP4 playback via On tape and relevant case study",
+      "originalDimensions": [
+        1920,
+        1080
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.77778,
+      "durationSeconds": 24.6
+    },
+    {
+      "id": "intro-poster",
+      "originalUrl": "https://files.cdn-files-a.com/uploads/9114910/normal_68919aa44066f-thumbnail.jpg",
+      "localPath": "dist/media/intro.webp",
+      "type": "image",
+      "title": "A word from Anshuman poster",
+      "description": null,
+      "category": "Personal",
+      "year": null,
+      "project": "about",
+      "usage": "Poster, thumbnails and editorial collages",
+      "originalDimensions": [
+        1920,
+        1080
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.77778,
+      "localDimensions": [
+        1200,
+        675
+      ]
+    },
+    {
+      "id": "teaser",
+      "originalUrl": "https://cdn-media.f-static.net/uploads/9114910/normal_68c5b6e2d95ab.mp4",
+      "localPath": null,
+      "type": "video",
+      "title": "Teaser",
+      "description": null,
+      "category": "Personal",
+      "year": null,
+      "project": "about",
+      "usage": "Original MP4 playback via On tape and relevant case study",
+      "originalDimensions": [
+        1920,
+        1080
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.77778,
+      "durationSeconds": 98.03
+    },
+    {
+      "id": "teaser-poster",
+      "originalUrl": "https://files.cdn-files-a.com/uploads/9114910/800_68c5b775ee49c.png",
+      "localPath": "dist/media/teaser.webp",
+      "type": "image",
+      "title": "Teaser poster",
+      "description": null,
+      "category": "Personal",
+      "year": null,
+      "project": "about",
+      "usage": "Poster, thumbnails and editorial collages",
+      "originalDimensions": [
+        800,
+        385
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 2.07792,
+      "localDimensions": [
+        528,
+        385
+      ]
+    },
+    {
+      "id": "nuros-1",
+      "originalUrl": "https://cdn-media.f-static.net/uploads/9114910/normal_6aa8dd14086b7.mp4",
+      "localPath": null,
+      "type": "video",
+      "title": "NUROS Â· Clip 1",
+      "description": null,
+      "category": "Student ambassador",
+      "year": null,
+      "project": "nuros",
+      "usage": "Original MP4 playback via On tape and relevant case study",
+      "originalDimensions": [
+        720,
+        1280
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 0.5625,
+      "durationSeconds": 39.75
+    },
+    {
+      "id": "nuros-1-poster",
+      "originalUrl": "https://files.cdn-files-a.com/uploads/9114910/2000_6aa8dd14086b7-thumbnail.jpg",
+      "localPath": "dist/media/nuros-1.webp",
+      "type": "image",
+      "title": "NUROS Â· Clip 1 poster",
+      "description": null,
+      "category": "Student ambassador",
+      "year": null,
+      "project": "nuros",
+      "usage": "Poster, thumbnails and editorial collages",
+      "originalDimensions": [
+        720,
+        1280
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 0.5625,
+      "localDimensions": [
+        675,
+        1200
+      ]
+    },
+    {
+      "id": "nuros-2",
+      "originalUrl": "https://cdn-media.f-static.net/uploads/9114910/normal_6aa8dd140af53.mp4",
+      "localPath": null,
+      "type": "video",
+      "title": "NUROS Â· Clip 2",
+      "description": null,
+      "category": "Student ambassador",
+      "year": null,
+      "project": "nuros",
+      "usage": "Original MP4 playback via On tape and relevant case study",
+      "originalDimensions": [
+        720,
+        1280
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 0.5625,
+      "durationSeconds": 51.9
+    },
+    {
+      "id": "nuros-2-poster",
+      "originalUrl": "https://files.cdn-files-a.com/uploads/9114910/2000_6aa8dd140af53-thumbnail.jpg",
+      "localPath": "dist/media/nuros-2.webp",
+      "type": "image",
+      "title": "NUROS Â· Clip 2 poster",
+      "description": null,
+      "category": "Student ambassador",
+      "year": null,
+      "project": "nuros",
+      "usage": "Poster, thumbnails and editorial collages",
+      "originalDimensions": [
+        720,
+        1280
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 0.5625,
+      "localDimensions": [
+        675,
+        408
+      ]
+    },
+    {
+      "id": "nuros-3",
+      "originalUrl": "https://cdn-media.f-static.net/uploads/9114910/normal_6aa8dde33edfb.mp4",
+      "localPath": null,
+      "type": "video",
+      "title": "NUROS Â· Clip 3",
+      "description": null,
+      "category": "Student ambassador",
+      "year": null,
+      "project": "nuros",
+      "usage": "Original MP4 playback via On tape and relevant case study",
+      "originalDimensions": [
+        1080,
+        1920
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 0.5625,
+      "durationSeconds": 57
+    },
+    {
+      "id": "nuros-3-poster",
+      "originalUrl": "https://files.cdn-files-a.com/uploads/9114910/2000_6aa8dde33edfb-thumbnail.jpg",
+      "localPath": "dist/media/nuros-3.webp",
+      "type": "image",
+      "title": "NUROS Â· Clip 3 poster",
+      "description": null,
+      "category": "Student ambassador",
+      "year": null,
+      "project": "nuros",
+      "usage": "Poster, thumbnails and editorial collages",
+      "originalDimensions": [
+        1080,
+        1920
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 0.5625,
+      "localDimensions": [
+        675,
+        1200
+      ]
+    },
+    {
+      "id": "trilight",
+      "originalUrl": "https://www.youtube.com/watch?v=XLGiyEU6bh4",
+      "localPath": null,
+      "type": "video",
+      "title": "Project Trilight",
+      "description": null,
+      "category": "School project",
+      "year": null,
+      "project": "trilight",
+      "usage": "YouTube playback via On tape",
+      "originalDimensions": null,
+      "fullSizeAvailable": true,
+      "aspectRatio": null,
+      "sourceHttpStatus": 200
+    },
+    {
+      "id": "trilight-poster",
+      "originalUrl": "https://i.ytimg.com/vi/XLGiyEU6bh4/hqdefault.jpg",
+      "localPath": "dist/media/trilight.webp",
+      "type": "image",
+      "title": "Project Trilight poster",
+      "description": null,
+      "category": "School project",
+      "year": null,
+      "project": "trilight",
+      "usage": "Film browser and project art",
+      "originalDimensions": [
+        480,
+        360
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.33333,
+      "localDimensions": [
+        480,
+        270
+      ]
+    },
+    {
+      "id": "hydro",
+      "originalUrl": "https://www.youtube.com/watch?v=2sfIF-2xBtI",
+      "localPath": null,
+      "type": "video",
+      "title": "Hydrophobiac",
+      "description": null,
+      "category": "Stella Science Fair",
+      "year": null,
+      "project": "hydro",
+      "usage": "YouTube playback via On tape",
+      "originalDimensions": null,
+      "fullSizeAvailable": true,
+      "aspectRatio": null,
+      "sourceHttpStatus": 200
+    },
+    {
+      "id": "hydro-poster",
+      "originalUrl": "https://i.ytimg.com/vi/2sfIF-2xBtI/hqdefault.jpg",
+      "localPath": "dist/media/hydro.webp",
+      "type": "image",
+      "title": "Hydrophobiac poster",
+      "description": null,
+      "category": "Stella Science Fair",
+      "year": null,
+      "project": "hydro",
+      "usage": "Film browser and project art",
+      "originalDimensions": [
+        480,
+        360
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.33333,
+      "localDimensions": [
+        480,
+        270
+      ]
+    },
+    {
+      "id": "masterchef",
+      "originalUrl": "https://www.youtube.com/watch?v=wY64d-5eSg0",
+      "localPath": null,
+      "type": "video",
+      "title": "MasterChef Competition",
+      "description": null,
+      "category": "Competition",
+      "year": null,
+      "project": "masterchef",
+      "usage": "YouTube playback via On tape",
+      "originalDimensions": null,
+      "fullSizeAvailable": true,
+      "aspectRatio": null,
+      "sourceHttpStatus": 200
+    },
+    {
+      "id": "masterchef-poster",
+      "originalUrl": "https://i.ytimg.com/vi/wY64d-5eSg0/hqdefault.jpg",
+      "localPath": "dist/media/masterchef.webp",
+      "type": "image",
+      "title": "MasterChef Competition poster",
+      "description": null,
+      "category": "Competition",
+      "year": null,
+      "project": "masterchef",
+      "usage": "Film browser and project art",
+      "originalDimensions": [
+        480,
+        360
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.33333,
+      "localDimensions": [
+        480,
+        270
+      ]
+    },
+    {
+      "id": "adnoc",
+      "originalUrl": "https://www.youtube.com/watch?v=27J_RU5Y-T8",
+      "localPath": null,
+      "type": "video",
+      "title": "ADNOC Project",
+      "description": null,
+      "category": "School project",
+      "year": null,
+      "project": "adnoc",
+      "usage": "YouTube playback via On tape",
+      "originalDimensions": null,
+      "fullSizeAvailable": true,
+      "aspectRatio": null,
+      "sourceHttpStatus": 200
+    },
+    {
+      "id": "adnoc-poster",
+      "originalUrl": "https://i.ytimg.com/vi/27J_RU5Y-T8/hqdefault.jpg",
+      "localPath": "dist/media/adnoc.webp",
+      "type": "image",
+      "title": "ADNOC Project poster",
+      "description": null,
+      "category": "School project",
+      "year": null,
+      "project": "adnoc",
+      "usage": "Film browser and project art",
+      "originalDimensions": [
+        480,
+        360
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.33333,
+      "localDimensions": [
+        480,
+        270
+      ]
+    },
+    {
+      "id": "ai",
+      "originalUrl": "https://www.youtube.com/watch?v=TKAvEwLYsNk",
+      "localPath": null,
+      "type": "video",
+      "title": "AI Awareness",
+      "description": null,
+      "category": "School project",
+      "year": null,
+      "project": "ai",
+      "usage": "YouTube playback via On tape",
+      "originalDimensions": null,
+      "fullSizeAvailable": true,
+      "aspectRatio": null,
+      "sourceHttpStatus": 200
+    },
+    {
+      "id": "ai-poster",
+      "originalUrl": "https://i.ytimg.com/vi/TKAvEwLYsNk/hqdefault.jpg",
+      "localPath": "dist/media/ai.webp",
+      "type": "image",
+      "title": "AI Awareness poster",
+      "description": null,
+      "category": "School project",
+      "year": null,
+      "project": "ai",
+      "usage": "Film browser and project art",
+      "originalDimensions": [
+        480,
+        360
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.33333,
+      "localDimensions": [
+        480,
+        270
+      ]
+    },
+    {
+      "id": "portrait",
+      "originalUrl": "https://files.cdn-files-a.com/uploads/9114910/2000_69735a4f72339.png",
+      "localPath": "dist/media/portrait.webp",
+      "type": "image",
+      "title": "Anshuman holding a book",
+      "description": null,
+      "category": "Personal",
+      "year": null,
+      "project": "about",
+      "usage": "Portrait crop from old site banner, used in opening and About collages",
+      "originalDimensions": [
+        992,
+        773
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.28331,
+      "localDimensions": [
+        409,
+        723
+      ]
+    },
+    {
+      "id": "site123-background",
+      "originalUrl": "https://cdn-media.f-static.net/uploads/9114910/normal_621392ed36b60.mp4",
+      "localPath": null,
+      "type": "video",
+      "title": "Original SITE123 header background",
+      "description": null,
+      "category": "Source decoration",
+      "year": null,
+      "project": null,
+      "usage": "Recorded for provenance. Design uses the portfolio material in the foreground.",
+      "originalDimensions": [
+        3840,
+        2160
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.77778,
+      "durationSeconds": 15
+    },
+    {
+      "id": "team-event-70",
+      "originalUrl": "https://files.cdn-files-a.com/uploads/9114910/2000_6818cd9520ff9.png",
+      "localPath": "dist/media/team-event-70.webp",
+      "type": "image",
+      "title": "First LEGO League Â· Nationals photograph",
+      "description": null,
+      "category": "Community",
+      "year": null,
+      "project": "about",
+      "usage": "First LEGO League photo cropped out of an archived social-post screenshot",
+      "originalDimensions": [
+        1392,
+        883
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.57644,
+      "localDimensions": [
+        707,
+        800
+      ]
+    },
+    {
+      "id": "team-event-71",
+      "originalUrl": "https://files.cdn-files-a.com/uploads/9114910/2000_6818cd9521556.png",
+      "localPath": "dist/media/team-event-71.webp",
+      "type": "image",
+      "title": "First LEGO League Â· Team photograph",
+      "description": null,
+      "category": "Community",
+      "year": null,
+      "project": "about",
+      "usage": "First LEGO League photo cropped out of an archived social-post screenshot",
+      "originalDimensions": [
+        1381,
+        885
+      ],
+      "fullSizeAvailable": true,
+      "aspectRatio": 1.56045,
+      "localDimensions": [
+        699,
+        800
+      ]
+    }
+  ]
+}

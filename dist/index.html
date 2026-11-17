@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="en" data-page="home">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#101113" />
+    <meta
+      name="description"
+      content="Anshuman’s portfolio of student projects, films, teams and recognition."
+    />
+    <title>Anshuman — Projects, films & recognition</title>
+    <link
+      rel="preload"
+      href="fonts/space-grotesk-400-700.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script src="archive-data.js" defer></script>
+    <script src="app.js" defer></script>
+  </head>
+  <body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+    <header class="topbar wrap home-header">
+      <a class="signature" href="#top" aria-label="Anshuman, home"
+        >Anshuman<span>.</span></a
+      >
+      <nav aria-label="Main navigation" class="nav">
+        <a href="#work">Work</a><a href="about.html">About</a
+        ><a href="awards.html">Awards <span aria-hidden="true">↗</span></a>
+      </nav>
+      <a class="nav-tape" href="#tapes"
+        >On tape <span aria-hidden="true">▸</span></a
+      >
+    </header>
+    <main id="main">
+      <div class="hero-act dark-surface" id="hero-act">
+        <section class="hero wrap" aria-labelledby="intro">
+          <div class="hero-copy">
+            <p class="overline">
+              <span class="signal" aria-hidden="true"></span> HEY, I’M ANSHUMAN
+            </p>
+            <h1 id="intro">
+              <span class="line"
+                ><span
+                  >ANSH<em>U</em>MAN<span class="hero-dot">.</span></span
+                ></span
+              >
+            </h1>
+            <p class="intro">
+              A personal portfolio of films, student projects, and the people
+              and moments behind them.
+            </p>
+            <a href="#work" class="button dark"
+              >Explore my work <span aria-hidden="true">↘</span></a
+            >
+          </div>
+          <div
+            class="collage"
+            id="hero-collage"
+            aria-label="A collage of Anshuman and his work"
+          >
+            <div class="orbit orbit-1" aria-hidden="true"></div>
+            <div class="orbit orbit-2" aria-hidden="true"></div>
+            <span class="collage-grid" aria-hidden="true"></span>
+            <div class="sticker" aria-hidden="true">✳︎</div>
+            <figure class="snapshot snapshot-work">
+              <img
+                src="media/trilight.webp"
+                alt="A model from Project Trilight"
+              />
+              <figcaption>THE PROJECTS</figcaption>
+            </figure>
+            <figure class="snapshot snapshot-me">
+              <img
+                src="media/portrait.webp"
+                alt="Anshuman holding a book"
+                fetchpriority="high"
+              />
+              <figcaption>
+                THAT’S ME <span aria-hidden="true">↗</span>
+              </figcaption>
+            </figure>
+            <figure class="snapshot snapshot-award">
+              <img
+                src="media/felicitation.webp"
+                alt="The MediaWaves award presentation"
+              />
+              <figcaption>THE MOMENTS</figcaption>
+            </figure>
+            <button
+              class="collage-play"
+              type="button"
+              data-film="intro"
+              aria-label="Watch a word from Anshuman"
+            >
+              <span class="collage-play-icon" aria-hidden="true">▶</span
+              ><span>PLAY<br />INTRO</span>
+            </button>
+          </div>
+        </section>
+      </div>
+
+      <section class="personal wrap" aria-labelledby="personal-title">
+        <div>
+          <p class="overline">INTRODUCTION</p>
+          <h2 class="personal-heading" id="personal-title">
+            One person.<br /><em>Many stories.</em>
+          </h2>
+        </div>
+        <div class="personal-copy">
+          <p>
+            I’ve made short films as a student ambassador, built projects for
+            school, and taken part in environmental and robotics teams. This is
+            where I keep the work and the stories behind it.
+          </p>
+          <a href="about.html">A little about me ↗</a>
+        </div>
+      </section>
+
+      <section class="work" id="work" aria-labelledby="work-title">
+        <div class="wrap">
+          <div class="section-title" data-reveal>
+            <p class="overline">01 / SELECTED WORK</p>
+            <h2 id="work-title">Selected <em>work</em><span>.</span></h2>
+          </div>
+          <div class="work-grid">
+            <article
+              class="project project-main"
+              id="project-trilight"
+              data-reveal
+            >
+              <a
+                href="trilight.html"
+                class="project-visual visual-trilight"
+                data-case="trilight"
+                data-cursor="VIEW PROJECT"
+                aria-label="Open Project Trilight"
+              >
+                <div class="project-backtype" aria-hidden="true">TRILIGHT</div>
+                <img src="media/trilight.webp" loading="lazy" alt="" />
+                <span class="project-open" aria-hidden="true">↗</span>
+              </a>
+              <div class="project-copy">
+                <div>
+                  <span class="tag">School project</span>
+                  <h3>Project Trilight</h3>
+                </div>
+                <p>A scale model and the video that takes you through it.</p>
+              </div>
+            </article>
+            <article
+              class="project project-nuros"
+              id="project-nuros"
+              data-reveal
+            >
+              <a
+                href="nuros.html"
+                class="project-visual visual-nuros"
+                data-case="nuros"
+                data-cursor="VIEW PROJECT"
+                aria-label="Open NUROS student ambassador work"
+              >
+                <span class="project-backtype" aria-hidden="true">ON CAM</span>
+                <img
+                  class="nuros-front"
+                  src="media/nuros-1.webp"
+                  loading="lazy"
+                  alt=""
+                />
+                <img
+                  class="nuros-back"
+                  src="media/nuros-3.webp"
+                  loading="lazy"
+                  alt=""
+                />
+                <span class="project-open" aria-hidden="true">↗</span>
+              </a>
+              <div class="project-copy">
+                <div>
+                  <span class="tag">Student ambassador</span>
+                  <h3>NUROS</h3>
+                </div>
+                <p>Three short videos from my student ambassador work.</p>
+              </div>
+            </article>
+            <article
+              class="project project-award"
+              id="project-mediawaves"
+              data-reveal
+            >
+              <a
+                href="mediawaves.html"
+                class="project-visual visual-award"
+                data-case="mediawaves"
+                data-cursor="VIEW PROJECT"
+                aria-label="Open MediaWaves Young Talent Award"
+              >
+                <span class="project-backtype" aria-hidden="true"
+                  >IN FRAME</span
+                >
+                <img src="media/felicitation.webp" loading="lazy" alt="" />
+                <span class="project-open" aria-hidden="true">↗</span>
+              </a>
+              <div class="project-copy">
+                <div>
+                  <span class="tag">Recognition</span>
+                  <h3>MediaWaves Young Talent Award</h3>
+                </div>
+                <p>A video from the felicitation ceremony.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="tapes" id="tapes" aria-labelledby="tapes-title">
+        <span id="films" class="legacy-anchor" aria-hidden="true"></span
+        ><span id="archive" class="legacy-anchor" aria-hidden="true"></span>
+        <div class="wrap">
+          <div class="section-title tape-title" data-reveal>
+            <div>
+              <p class="overline">02 / VIDEO COLLECTION</p>
+              <h2 id="tapes-title">On tape<span>.</span></h2>
+            </div>
+            <p>
+              School experiments, competitions, and a few clips from the
+              archive. Pick a channel to see what’s on.
+            </p>
+          </div>
+          <div class="deck" data-reveal>
+            <div class="monitor">
+              <button
+                type="button"
+                class="screen"
+                id="tape-play"
+                data-cursor="PLAY FILM"
+                aria-label="Play selected video"
+              >
+                <img
+                  id="tape-image"
+                  src="media/hydro.webp"
+                  alt=""
+                  loading="lazy"
+                />
+                <span class="screen-scan" aria-hidden="true"></span>
+                <span class="screen-hud overline"
+                  ><span id="tape-channel">CH 01</span><span>▸ PLAY</span></span
+                >
+                <span class="screen-play" aria-hidden="true">▶</span>
+              </button>
+              <div class="deck-label">
+                <div aria-live="polite">
+                  <strong id="tape-name">Hydrophobiac</strong
+                  ><span class="overline" id="tape-type"
+                    >STELLA SCIENCE FAIR</span
+                  >
+                </div>
+                <span class="deck-led" aria-hidden="true"></span>
+              </div>
+            </div>
+            <div class="channels">
+              <div class="channel-head">
+                <span class="overline" id="channel-heading"
+                  >CHANNEL SELECT</span
+                >
+                <div class="channel-arrows">
+                  <button
+                    type="button"
+                    id="tape-prev"
+                    aria-label="Previous channel"
+                  >
+                    ←</button
+                  ><button
+                    type="button"
+                    id="tape-next"
+                    aria-label="Next channel"
+                  >
+                    →
+                  </button>
+                </div>
+              </div>
+              <div id="tape-list" aria-labelledby="channel-heading"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="about wrap" id="about" aria-labelledby="about-title">
+        <div class="about-copy" data-reveal>
+          <p class="overline">03 / ABOUT ME</p>
+          <h2 id="about-title">Beyond<br />the projects<span>.</span></h2>
+          <p>
+            My school years have taken me from environmental clubs and Model UN
+            to project management on a robotics team and making videos as a
+            student ambassador.
+          </p>
+          <a class="button dark" href="about.html"
+            >Read my story <span aria-hidden="true">↗</span></a
+          >
+        </div>
+        <div class="team-list" id="team-list" data-reveal></div>
+      </section>
+
+      <section
+        class="recognition"
+        id="recognition"
+        aria-labelledby="recognition-title"
+      >
+        <div class="wrap recognition-inner" data-reveal>
+          <div>
+            <p class="overline">04 / RECOGNITION</p>
+            <h2 id="recognition-title">
+              The awards<br />cabinet<span>.</span>
+            </h2>
+            <a class="button dark" href="awards.html"
+              >Browse the awards archive <span aria-hidden="true">↗</span></a
+            >
+          </div>
+          <div class="paper-stack" aria-hidden="true">
+            <img src="media/certificate-1.webp" alt="" loading="lazy" /><img
+              src="media/certificate-43.webp"
+              alt=""
+              loading="lazy"
+            /><img src="media/team-event-70.webp" alt="" loading="lazy" /><img
+              src="media/felicitation.webp"
+              alt=""
+              loading="lazy"
+            /><span>✳︎</span>
+          </div>
+          <div class="recognition-picks">
+            <a href="mediawaves.html"
+              >MediaWaves Young Talent Award
+              <span aria-hidden="true">↗</span></a
+            >
+            <a href="about.html#first-lego-league"
+              >First LEGO League championships
+              <span aria-hidden="true">↗</span></a
+            >
+            <a href="awards.html?category=UN%20Earth%20Day%20Award"
+              >UN Earth Day Award <span aria-hidden="true">↗</span></a
+            >
+            <a href="awards.html?category=SCHOLAR%20AWARD%20AND%20COMMENDATION"
+              >Scholar awards &amp; commendations
+              <span aria-hidden="true">↗</span></a
+            >
+          </div>
+        </div>
+      </section>
+      <section class="ending" id="contact">
+        <div class="wrap ending-inner">
+          <p class="overline">05 / CONTACT</p>
+          <h2>Let’s talk<span>.</span></h2>
+          <span class="ending-glyph" aria-hidden="true">✳︎</span>
+          <a class="button" href="mailto:anshuman@beaconofunity.com"
+            >anshuman@beaconofunity.com <span aria-hidden="true">↗</span></a
+          >
+        </div>
+      </section>
+    </main>
+
+    <footer class="wrap footer">
+      <a class="signature" href="#top">Anshuman<span>.</span></a
+      ><a class="overline" href="#top">BACK TO TOP ↑</a>
+    </footer>
+    <button
+      class="menu-toggle"
+      id="menu-toggle"
+      type="button"
+      aria-haspopup="dialog"
+      aria-controls="menu-panel"
+    >
+      <span aria-hidden="true">✳︎</span> MENU
+    </button>
+    <dialog
+      class="menu-panel dark-surface"
+      id="menu-panel"
+      aria-labelledby="menu-heading"
+    >
+      <div class="menu-top">
+        <p class="overline" id="menu-heading">ANSHUMAN / INDEX</p>
+        <button id="menu-close" aria-label="Close menu" type="button">×</button>
+      </div>
+      <nav class="menu-links" aria-label="Portfolio index">
+        <a href="index.html"
+          ><span class="overline">01</span>Home <i aria-hidden="true">↗</i></a
+        >
+        <a href="index.html#work"
+          ><span class="overline">02</span>Work <i aria-hidden="true">↗</i></a
+        >
+        <a href="index.html#tapes"
+          ><span class="overline">03</span>On tape
+          <i aria-hidden="true">↗</i></a
+        >
+        <a href="about.html"
+          ><span class="overline">04</span>About <i aria-hidden="true">↗</i></a
+        >
+        <a href="awards.html"
+          ><span class="overline">05</span>Recognition
+          <i aria-hidden="true">↗</i></a
+        >
+        <a href="index.html#contact"
+          ><span class="overline">06</span>Contact
+          <i aria-hidden="true">↗</i></a
+        >
+      </nav>
+    </dialog>
+    <dialog id="viewer" class="dark-surface" aria-labelledby="viewer-title">
+      <div class="viewer-bar">
+        <h2 id="viewer-title"></h2>
+        <button type="button" id="close-viewer" aria-label="Close viewer">
+          ×
+        </button>
+      </div>
+      <div id="viewer-content"></div>
+      <a id="original" target="_blank" rel="noopener">Open original ↗</a>
+    </dialog>
+    <span class="cursor-label" aria-hidden="true" id="cursor-label"></span>
+  </body>
+</html>
