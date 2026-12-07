@@ -1,0 +1,16 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import vm from 'node:vm';
+const root=path.resolve(import.meta.dirname,'..'),site=path.join(root,'site'),out=path.join(root,'dist');
+if(path.dirname(out)!==root||path.basename(out)!=='dist')throw Error('Unsafe output directory.');
+fs.rmSync(out,{recursive:true,force:true});fs.mkdirSync(path.join(out,'server'),{recursive:true});
+const ctx={window:{}};vm.runInNewContext(fs.readFileSync(path.join(site,'archive-data.js'),'utf8'),ctx);
+const seed={...ctx.window.archiveData,pages:{},sections:[]};seed.clubs=seed.clubs.map((x,i)=>({...x,id:'club-'+i}));
+const editable=JSON.parse(fs.readFileSync(path.join(root,'editable.json'),'utf8'));
+const types={'.html':'text/html;charset=utf-8','.js':'text/javascript;charset=utf-8','.css':'text/css;charset=utf-8','.woff2':'font/woff2','.webp':'image/webp','.jpg':'image/jpeg','.png':'image/png','.svg':'image/svg+xml','.txt':'text/plain'};
+const assets={};
+function walk(dir){for(const entry of fs.readdirSync(dir,{withFileTypes:true})){const full=path.join(dir,entry.name);if(entry.isDirectory())walk(full);else{const name=path.relative(site,full).replaceAll('\\','/');assets[name]=[types[path.extname(name)]||'application/octet-stream',fs.readFileSync(full).toString('base64')];}}}walk(site);
+const constants='const ASSETS='+JSON.stringify(assets)+';\nconst SEED='+JSON.stringify(seed)+';\nconst EDITABLE='+JSON.stringify(editable)+';\nconst PAGE_NAMES='+JSON.stringify(Object.keys(editable))+';\n';
+fs.writeFileSync(path.join(out,'server/index.js'),constants+fs.readFileSync(path.join(root,'worker/index.mjs'),'utf8'));
+fs.mkdirSync(path.join(out,'.openai'),{recursive:true});fs.copyFileSync(path.join(root,'.openai/hosting.json'),path.join(out,'.openai/hosting.json'));fs.cpSync(path.join(root,'drizzle'),path.join(out,'.openai/drizzle'),{recursive:true});
+console.log('Built portfolio Worker with '+Object.keys(assets).length+' assets, '+Object.keys(editable).length+' editable pages and D1/R2 bindings.');

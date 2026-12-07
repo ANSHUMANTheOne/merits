@@ -1,0 +1,815 @@
+{
+  "about.html": [
+    {
+      "id": "field-1",
+      "tag": "a",
+      "text": "Anshuman.",
+      "href": "index.html"
+    },
+    {
+      "id": "field-2",
+      "tag": "a",
+      "text": "Stories",
+      "href": "index.html#welcome"
+    },
+    {
+      "id": "field-3",
+      "tag": "a",
+      "text": "About",
+      "href": "about.html"
+    },
+    {
+      "id": "field-4",
+      "tag": "a",
+      "text": "Awards ↗",
+      "href": "awards.html"
+    },
+    {
+      "id": "field-5",
+      "tag": "a",
+      "text": "On tape ▸",
+      "href": "index.html#tapes"
+    },
+    {
+      "id": "field-6",
+      "tag": "a",
+      "text": "← HOME",
+      "href": "index.html"
+    },
+    {
+      "id": "field-7",
+      "tag": "p",
+      "text": "ABOUT / ANSHUMAN"
+    },
+    {
+      "id": "field-8",
+      "tag": "h1",
+      "text": "A little bit ofeverything."
+    },
+    {
+      "id": "field-9",
+      "tag": "p",
+      "text": "Films, school projects, robotics, and the teams I’ve been part of."
+    },
+    {
+      "id": "field-10",
+      "tag": "img",
+      "src": "media/portrait.webp",
+      "alt": "Anshuman holding a book"
+    },
+    {
+      "id": "field-11",
+      "tag": "img",
+      "src": "media/teaser.webp",
+      "alt": "Anshuman with students at a school presentation"
+    },
+    {
+      "id": "field-12",
+      "tag": "h2",
+      "text": "Hi, I’m Anshuman."
+    },
+    {
+      "id": "field-13",
+      "tag": "p",
+      "text": "I’ve been a student ambassador for NUROS and Volunteer Hub AE, a Green Champion with Tawazoun, and a project manager with the Pelagic Pioneers at First LEGO League. I’ve also been part of EcoGen and my school’s Model UN team."
+    },
+    {
+      "id": "field-14",
+      "tag": "p",
+      "text": "I started this portfolio to keep my videos, projects, and the things I’ve learned together."
+    },
+    {
+      "id": "field-15",
+      "tag": "p",
+      "text": "TEAMS / FIRST LEGO LEAGUE"
+    },
+    {
+      "id": "field-16",
+      "tag": "h2",
+      "text": "Pelagic Pioneers."
+    },
+    {
+      "id": "field-17",
+      "tag": "p",
+      "text": "I was project manager for the Pelagic Pioneers. We became regional and national champions and were selected to represent the UAE internationally."
+    },
+    {
+      "id": "field-18",
+      "tag": "img",
+      "src": "media/team-event-70.webp",
+      "alt": "Pelagic Pioneers at the national competition"
+    },
+    {
+      "id": "field-19",
+      "tag": "img",
+      "src": "media/team-event-71.webp",
+      "alt": "The Pelagic Pioneers team together"
+    },
+    {
+      "id": "field-20",
+      "tag": "a",
+      "text": "Anshuman.",
+      "href": "index.html"
+    },
+    {
+      "id": "field-21",
+      "tag": "a",
+      "text": "BACK TO TOP ↑",
+      "href": "#top"
+    }
+  ],
+  "awards.html": [
+    {
+      "id": "field-1",
+      "tag": "a",
+      "text": "Anshuman.",
+      "href": "index.html"
+    },
+    {
+      "id": "field-2",
+      "tag": "a",
+      "text": "Stories",
+      "href": "index.html#welcome"
+    },
+    {
+      "id": "field-3",
+      "tag": "a",
+      "text": "About",
+      "href": "about.html"
+    },
+    {
+      "id": "field-4",
+      "tag": "a",
+      "text": "Awards ↗",
+      "href": "awards.html"
+    },
+    {
+      "id": "field-5",
+      "tag": "a",
+      "text": "On tape ▸",
+      "href": "index.html#tapes"
+    },
+    {
+      "id": "field-6",
+      "tag": "a",
+      "text": "← HOME",
+      "href": "index.html"
+    },
+    {
+      "id": "field-7",
+      "tag": "p",
+      "text": "A COLLECTION OF MILESTONES"
+    },
+    {
+      "id": "field-8",
+      "tag": "h1",
+      "text": "Earned.Remembered."
+    },
+    {
+      "id": "field-9",
+      "tag": "p",
+      "text": "From the classroom to the competition floor.Awards, commendations, and the moments behind them."
+    },
+    {
+      "id": "field-10",
+      "tag": "a",
+      "text": "EXPLORE THE COLLECTION ↓",
+      "href": "#collection"
+    },
+    {
+      "id": "field-12",
+      "tag": "img",
+      "src": "media/team-event-70.webp",
+      "alt": "The Pelagic Pioneers with their First LEGO League award"
+    },
+    {
+      "id": "field-14",
+      "tag": "img",
+      "src": "media/certificate-43.webp",
+      "alt": "UN Earth Day recognition certificate"
+    },
+    {
+      "id": "field-16",
+      "tag": "img",
+      "src": "media/felicitation.webp",
+      "alt": "MediaWaves award ceremony"
+    },
+    {
+      "id": "field-17",
+      "tag": "a",
+      "text": "Anshuman.",
+      "href": "index.html"
+    },
+    {
+      "id": "field-18",
+      "tag": "a",
+      "text": "BACK TO TOP ↑",
+      "href": "#top"
+    }
+  ],
+  "index.html": [
+    {
+      "id": "field-1",
+      "tag": "a",
+      "text": "Anshuman.",
+      "href": "#top"
+    },
+    {
+      "id": "field-2",
+      "tag": "a",
+      "text": "Stories",
+      "href": "#welcome"
+    },
+    {
+      "id": "field-3",
+      "tag": "a",
+      "text": "About",
+      "href": "about.html"
+    },
+    {
+      "id": "field-4",
+      "tag": "a",
+      "text": "Awards ↗",
+      "href": "awards.html"
+    },
+    {
+      "id": "field-5",
+      "tag": "a",
+      "text": "On tape ▸",
+      "href": "#tapes"
+    },
+    {
+      "id": "field-6",
+      "tag": "p",
+      "text": "HEY, I’M ANSHUMAN"
+    },
+    {
+      "id": "field-7",
+      "tag": "h1",
+      "text": "ANSHUMAN."
+    },
+    {
+      "id": "field-8",
+      "tag": "p",
+      "text": "Awards, experiences, and the stories behind them."
+    },
+    {
+      "id": "field-9",
+      "tag": "a",
+      "text": "Meet Anshuman ↘",
+      "href": "#welcome"
+    },
+    {
+      "id": "field-10",
+      "tag": "img",
+      "src": "media/hackathon-win.png",
+      "alt": "Anshuman presenting at the hackathon he won"
+    },
+    {
+      "id": "field-11",
+      "tag": "figcaption",
+      "text": "HACKATHON / WINNER"
+    },
+    {
+      "id": "field-12",
+      "tag": "img",
+      "src": "media/portrait.webp",
+      "alt": "Anshuman, published author, holding his book"
+    },
+    {
+      "id": "field-13",
+      "tag": "figcaption",
+      "text": "PUBLISHED AUTHOR ↗"
+    },
+    {
+      "id": "field-14",
+      "tag": "img",
+      "src": "media/felicitation.webp",
+      "alt": "The MediaWaves award presentation"
+    },
+    {
+      "id": "field-15",
+      "tag": "figcaption",
+      "text": "MEDIAWAVES / YOUNG TALENT AWARD"
+    },
+    {
+      "id": "field-16",
+      "tag": "img",
+      "src": "media/portrait-bling.jpg",
+      "alt": "Anshuman in a navy suit and red tie"
+    },
+    {
+      "id": "field-17",
+      "tag": "figcaption",
+      "text": "OFF THE CLOCK"
+    },
+    {
+      "id": "field-18",
+      "tag": "p",
+      "text": "A PERSONAL INTRODUCTION"
+    },
+    {
+      "id": "field-19",
+      "tag": "h2",
+      "text": "A word fromAnshuman."
+    },
+    {
+      "id": "field-20",
+      "tag": "img",
+      "src": "media/intro.webp",
+      "alt": "Anshuman’s introduction video"
+    },
+    {
+      "id": "field-21",
+      "tag": "p",
+      "text": "SCHOOL DAYS / THE TEASER"
+    },
+    {
+      "id": "field-22",
+      "tag": "h2",
+      "text": "Momentsthat stay."
+    },
+    {
+      "id": "field-23",
+      "tag": "p",
+      "text": "From a winning hackathon presentation to my school award felicitation. A glimpse of the moments along the way."
+    },
+    {
+      "id": "field-24",
+      "tag": "img",
+      "src": "media/hackathon-win.png",
+      "alt": "Anshuman presenting at his winning hackathon, featured in the school teaser"
+    },
+    {
+      "id": "field-25",
+      "tag": "p",
+      "text": "RECOGNITION, THROUGH THE YEARS"
+    },
+    {
+      "id": "field-26",
+      "tag": "h2",
+      "text": "AWARDS"
+    },
+    {
+      "id": "field-27",
+      "tag": "a",
+      "text": "Explore the full collection ↗",
+      "href": "awards.html"
+    },
+    {
+      "id": "field-28",
+      "tag": "p",
+      "text": "MEDIAWAVES / YOUNG TALENT AWARD / 2025"
+    },
+    {
+      "id": "field-29",
+      "tag": "h2",
+      "text": "A momentto remember."
+    },
+    {
+      "id": "field-30",
+      "tag": "img",
+      "src": "media/felicitation.webp",
+      "alt": "MediaWaves Young Talent Award ceremony"
+    },
+    {
+      "id": "field-31",
+      "tag": "h3",
+      "text": "MediaWavesYoung Talent Award"
+    },
+    {
+      "id": "field-32",
+      "tag": "a",
+      "text": "The felicitation & coverage ↗",
+      "href": "mediawaves.html"
+    },
+    {
+      "id": "field-33",
+      "tag": "p",
+      "text": "NUROS / STUDENT AMBASSADOR"
+    },
+    {
+      "id": "field-34",
+      "tag": "h2",
+      "text": "UGC.On camera."
+    },
+    {
+      "id": "field-35",
+      "tag": "p",
+      "text": "Content created for NUROS as a student ambassador."
+    },
+    {
+      "id": "field-36",
+      "tag": "a",
+      "text": "Explore NUROS content ↗",
+      "href": "nuros.html"
+    },
+    {
+      "id": "field-37",
+      "tag": "img",
+      "src": "media/nuros-1.webp",
+      "alt": "NUROS student ambassador content, clip 1"
+    },
+    {
+      "id": "field-38",
+      "tag": "img",
+      "src": "media/nuros-2.webp",
+      "alt": "NUROS student ambassador content, clip 2"
+    },
+    {
+      "id": "field-39",
+      "tag": "img",
+      "src": "media/nuros-3.webp",
+      "alt": "NUROS student ambassador content, clip 3"
+    },
+    {
+      "id": "field-40",
+      "tag": "p",
+      "text": "CLUBS & INITIATIVES"
+    },
+    {
+      "id": "field-41",
+      "tag": "h2",
+      "text": "People.Purpose."
+    },
+    {
+      "id": "field-42",
+      "tag": "p",
+      "text": "My school years have taken me from environmental clubs and Model UN to project management on a robotics team and making videos as a student ambassador."
+    },
+    {
+      "id": "field-43",
+      "tag": "a",
+      "text": "Read my story ↗",
+      "href": "about.html"
+    },
+    {
+      "id": "field-44",
+      "tag": "p",
+      "text": "FROM THE ARCHIVE"
+    },
+    {
+      "id": "field-45",
+      "tag": "h2",
+      "text": "On tape."
+    },
+    {
+      "id": "field-46",
+      "tag": "p",
+      "text": "School experiments, competitions, and a few clips from the archive. Pick a channel to see what’s on."
+    },
+    {
+      "id": "field-47",
+      "tag": "img",
+      "src": "media/hydro.webp",
+      "alt": ""
+    },
+    {
+      "id": "field-48",
+      "tag": "p",
+      "text": "GET IN TOUCH"
+    },
+    {
+      "id": "field-49",
+      "tag": "h2",
+      "text": "Have somethingin mind?"
+    },
+    {
+      "id": "field-50",
+      "tag": "p",
+      "text": "Start a conversation."
+    },
+    {
+      "id": "field-51",
+      "tag": "a",
+      "text": "anshuman@beaconofunity.com ↗",
+      "href": "mailto:anshuman@beaconofunity.com"
+    },
+    {
+      "id": "field-52",
+      "tag": "a",
+      "text": "Anshuman.",
+      "href": "#top"
+    },
+    {
+      "id": "field-53",
+      "tag": "a",
+      "text": "BACK TO TOP ↑",
+      "href": "#top"
+    }
+  ],
+  "mediawaves.html": [
+    {
+      "id": "field-1",
+      "tag": "a",
+      "text": "Anshuman.",
+      "href": "index.html"
+    },
+    {
+      "id": "field-2",
+      "tag": "a",
+      "text": "Stories",
+      "href": "index.html#welcome"
+    },
+    {
+      "id": "field-3",
+      "tag": "a",
+      "text": "About",
+      "href": "about.html"
+    },
+    {
+      "id": "field-4",
+      "tag": "a",
+      "text": "Awards ↗",
+      "href": "awards.html"
+    },
+    {
+      "id": "field-5",
+      "tag": "a",
+      "text": "On tape ▸",
+      "href": "index.html#tapes"
+    },
+    {
+      "id": "field-6",
+      "tag": "a",
+      "text": "← PORTFOLIO",
+      "href": "index.html#mediawaves"
+    },
+    {
+      "id": "field-7",
+      "tag": "p",
+      "text": "03 / RECOGNITION"
+    },
+    {
+      "id": "field-8",
+      "tag": "h1",
+      "text": "MediaWaves Young Talent Award."
+    },
+    {
+      "id": "field-9",
+      "tag": "p",
+      "text": "A moment from the Young Talent Award ceremony."
+    },
+    {
+      "id": "field-10",
+      "tag": "img",
+      "src": "media/felicitation.webp",
+      "alt": "Photograph from the MediaWaves Young Talent Award presentation"
+    },
+    {
+      "id": "field-11",
+      "tag": "h2",
+      "text": "At the ceremony"
+    },
+    {
+      "id": "field-12",
+      "tag": "p",
+      "text": "This footage records the MediaWaves Young Talent Award felicitation. The full recognition archive brings together certificates and awards from my other activities."
+    },
+    {
+      "id": "field-13",
+      "tag": "img",
+      "src": "media/felicitation.webp",
+      "alt": ""
+    },
+    {
+      "id": "field-14",
+      "tag": "p",
+      "text": "Read the award coverage ↗"
+    },
+    {
+      "id": "field-15",
+      "tag": "a",
+      "text": "Read the award coverage ↗",
+      "href": "awards.html?category=TALENT%20AWARDS"
+    },
+    {
+      "id": "field-16",
+      "tag": "a",
+      "text": "NEXT STORYProject Trilight↗",
+      "href": "trilight.html"
+    },
+    {
+      "id": "field-17",
+      "tag": "a",
+      "text": "Anshuman.",
+      "href": "index.html"
+    },
+    {
+      "id": "field-18",
+      "tag": "a",
+      "text": "BACK TO TOP ↑",
+      "href": "#top"
+    }
+  ],
+  "nuros.html": [
+    {
+      "id": "field-1",
+      "tag": "a",
+      "text": "Anshuman.",
+      "href": "index.html"
+    },
+    {
+      "id": "field-2",
+      "tag": "a",
+      "text": "Stories",
+      "href": "index.html#welcome"
+    },
+    {
+      "id": "field-3",
+      "tag": "a",
+      "text": "About",
+      "href": "about.html"
+    },
+    {
+      "id": "field-4",
+      "tag": "a",
+      "text": "Awards ↗",
+      "href": "awards.html"
+    },
+    {
+      "id": "field-5",
+      "tag": "a",
+      "text": "On tape ▸",
+      "href": "index.html#tapes"
+    },
+    {
+      "id": "field-6",
+      "tag": "a",
+      "text": "← PORTFOLIO",
+      "href": "index.html#nuros"
+    },
+    {
+      "id": "field-7",
+      "tag": "p",
+      "text": "02 / STUDENT AMBASSADOR"
+    },
+    {
+      "id": "field-8",
+      "tag": "h1",
+      "text": "NUROS."
+    },
+    {
+      "id": "field-9",
+      "tag": "p",
+      "text": "UGC content created as a NUROS student ambassador."
+    },
+    {
+      "id": "field-10",
+      "tag": "img",
+      "src": "media/nuros-1.webp",
+      "alt": "Anshuman in a NUROS clip"
+    },
+    {
+      "id": "field-11",
+      "tag": "img",
+      "src": "media/nuros-2.webp",
+      "alt": "NUROS materials from the second clip"
+    },
+    {
+      "id": "field-12",
+      "tag": "img",
+      "src": "media/nuros-3.webp",
+      "alt": "NUROS materials from the third clip"
+    },
+    {
+      "id": "field-13",
+      "tag": "h2",
+      "text": "Three videos for NUROS"
+    },
+    {
+      "id": "field-14",
+      "tag": "p",
+      "text": "I made three short videos as a student ambassador. The clips feature NUROS materials in different setups, from a direct-to-camera segment to close-ups of the materials."
+    },
+    {
+      "id": "field-15",
+      "tag": "img",
+      "src": "media/nuros-1.webp",
+      "alt": ""
+    },
+    {
+      "id": "field-16",
+      "tag": "img",
+      "src": "media/nuros-2.webp",
+      "alt": ""
+    },
+    {
+      "id": "field-17",
+      "tag": "img",
+      "src": "media/nuros-3.webp",
+      "alt": ""
+    },
+    {
+      "id": "field-18",
+      "tag": "a",
+      "text": "NEXT STORYMediaWaves Young Talent Award↗",
+      "href": "mediawaves.html"
+    },
+    {
+      "id": "field-19",
+      "tag": "a",
+      "text": "Anshuman.",
+      "href": "index.html"
+    },
+    {
+      "id": "field-20",
+      "tag": "a",
+      "text": "BACK TO TOP ↑",
+      "href": "#top"
+    }
+  ],
+  "trilight.html": [
+    {
+      "id": "field-1",
+      "tag": "a",
+      "text": "Anshuman.",
+      "href": "index.html"
+    },
+    {
+      "id": "field-2",
+      "tag": "a",
+      "text": "Stories",
+      "href": "index.html#welcome"
+    },
+    {
+      "id": "field-3",
+      "tag": "a",
+      "text": "About",
+      "href": "about.html"
+    },
+    {
+      "id": "field-4",
+      "tag": "a",
+      "text": "Awards ↗",
+      "href": "awards.html"
+    },
+    {
+      "id": "field-5",
+      "tag": "a",
+      "text": "On tape ▸",
+      "href": "index.html#tapes"
+    },
+    {
+      "id": "field-6",
+      "tag": "a",
+      "text": "← PORTFOLIO",
+      "href": "index.html#tapes"
+    },
+    {
+      "id": "field-7",
+      "tag": "p",
+      "text": "01 / SCHOOL PROJECT"
+    },
+    {
+      "id": "field-8",
+      "tag": "h1",
+      "text": "Project Trilight."
+    },
+    {
+      "id": "field-9",
+      "tag": "p",
+      "text": "A scale model, shown in a filmed walkthrough."
+    },
+    {
+      "id": "field-10",
+      "tag": "img",
+      "src": "media/trilight.webp",
+      "alt": "A still from the Project Trilight walkthrough"
+    },
+    {
+      "id": "field-11",
+      "tag": "h2",
+      "text": "The model walkthrough"
+    },
+    {
+      "id": "field-12",
+      "tag": "p",
+      "text": "The video moves around the physical model and its illustrated labels, showing the project from several angles."
+    },
+    {
+      "id": "field-13",
+      "tag": "img",
+      "src": "media/trilight.webp",
+      "alt": ""
+    },
+    {
+      "id": "field-14",
+      "tag": "a",
+      "text": "NEXT STORYNUROS↗",
+      "href": "nuros.html"
+    },
+    {
+      "id": "field-15",
+      "tag": "a",
+      "text": "Anshuman.",
+      "href": "index.html"
+    },
+    {
+      "id": "field-16",
+      "tag": "a",
+      "text": "BACK TO TOP ↑",
+      "href": "#top"
+    }
+  ]
+}

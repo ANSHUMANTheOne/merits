@@ -1,32 +1,40 @@
-# Anshuman — A Living Portfolio
+# Anshuman Merits
 
-A personal portfolio for Anshuman's projects, films, teams, and recognition. The site is buildless HTML, CSS, and JavaScript.
+GitHub Pages: https://anshumantheone.github.io/merits/
 
-## Run locally
+Hosted editor service: https://anshuman-personal-archive.stripedpark4.chatgpt.site/
+Owner editor: https://anshuman-personal-archive.stripedpark4.chatgpt.site/admin
 
-From the repository root, run:
+A public personal portfolio featuring published work, student ambassador UGC, clubs, projects and a searchable recognition archive. The owner editor manages text, images, links, achievements, clubs, videos and new sections.
 
-    python -m http.server 8000 --directory dist
+## Project structure
 
-Open http://localhost:8000. No npm installation, environment variables, or build step is required. The original MP4s, full-size award images, and YouTube videos need internet access.
+- `site/`: HTML, CSS, JavaScript, fonts and original media assets.
+- `worker/index.mjs`: server routes, owner authorization, persistent content and image uploads.
+- `editable.json`: stable page field identifiers and their original values.
+- `db/schema.ts` and `drizzle/`: D1 schema and immutable migration history.
+- `scripts/build.mjs`: dependency-free build that bundles the existing design and assets into a Worker.
+- `dist/server/index.js`: generated deployment output; edit source files instead.
+- `asset-manifest.json`: original media provenance and recognition records.
 
-## Content map
+## Build
 
-| Page | Content |
-| --- | --- |
-| dist/index.html | Interactive opening collage, featured work, retro TV media browser, selected recognition, and approved contact address |
-| dist/trilight.html | Project Trilight and its walkthrough |
-| dist/nuros.html | Student ambassador work and three NUROS clips |
-| dist/mediawaves.html | Young Talent Award feature and felicitation film |
-| dist/about.html | Anshuman's introduction, clubs and volunteering, and the Pelagic Pioneers |
-| dist/awards.html | Searchable recognition records, grouped filters, and full-size image viewer |
-| dist/archive-data.js | Original films, team information, and recognition catalogue |
-| asset-manifest.json | Original URLs, local assets, verified dates and dimensions where available, uses, and alternate source images |
+Requires Node 24 or newer. Run `npm run build`. Normal builds have no third-party runtime dependencies.
 
-The recognition catalogue consolidates 141 source image URLs into 73 records across 22 original categories. The landing page features a small selection. Original long-form media remains on its source host. The original SITE123 decorative background is recorded for provenance.
+To change the database schema, install the development dependencies, edit `db/schema.ts`, and run `npm run db:generate`. Review the generated migration before publishing. Do not modify applied migrations.
 
-## Sites hosting
+## Hosting and administration
 
-The tracked .openai/hosting.json identifies the existing Sites project and serves dist as static content. Sites access is owner-private. The GitHub repository is a source copy. This repository has no deployment workflow.
+Sites hosts the public portfolio. Its gateway handles ChatGPT sign-in. The Worker checks the authenticated identity against the owner email configured in the `PORTFOLIO_OWNER_EMAIL` runtime secret; it does not accept a password from browser code. Every editor API operation is authorized on the server, and writes also require same-origin requests. The editor does not grant access to other visitors.
 
-Site fonts are served locally. Their Open Font License notices are in dist/fonts.
+The manifest declares `DB` for D1 and `BUCKET` for R2. Sites provisions the resources and applies the packaged Drizzle migrations. Content is stored in D1 and uploaded JPEG, PNG, WebP and GIF images are stored in R2. Existing files and records remain available after redeployment. Updates include revision checks to prevent stale editor tabs overwriting newer changes.
+
+Visit `/admin`, sign in with the site's owner account, choose an editor section and make changes. Click **Publish changes** to save them online. Use **Export backup** to download the content as JSON. Videos can use direct HTTPS video or YouTube URLs. New videos appear in the On tape section; new custom sections appear near the end of the selected page.
+
+The GitHub repository is the source-code copy, not the database or upload bucket. Publishing in the editor updates content immediately and does not make a Git commit. No GitHub collaborator or deployment key is needed for the site.
+
+The original recognition catalogue consolidates 141 image URLs into 73 records across 22 categories. Original long-form media remains on its source host. Font licenses are preserved in `site/fonts/`.
+
+## GitHub Pages
+
+Run `npm run build:pages` to regenerate `docs/`. GitHub Pages publishes the `docs` folder from `main`, with `.nojekyll` for static hosting. Public pages load the latest published certificates, clubs, videos and page edits from the Sites service. Local seed data remains available as a fallback. Open `admin.html` on GitHub Pages to reach the owner-only editor on Sites. The protected API and uploaded media remain on Sites; GitHub Pages itself runs no server or password handler.
